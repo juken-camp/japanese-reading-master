@@ -2,11 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#173f6b">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="国語読解バイブル">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>国語読解・完全攻略バイブル｜JUKEN CAMP</title>
 <style>
 :root{
@@ -19,26 +15,14 @@
   --sub:#5c6270;
 }
 *{box-sizing:border-box}
-html{width:100%;max-width:100%;overflow-x:hidden;-webkit-text-size-adjust:100%;scroll-behavior:smooth;overscroll-behavior-x:none}
+html{-webkit-text-size-adjust:100%}
 body{
-  width:100%;max-width:100%;margin:0;overflow-x:hidden;background:var(--paper);color:var(--ink);
+  margin:0;background:var(--paper);color:var(--ink);
   font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","YuGothic","Noto Sans CJK JP","Noto Sans JP",sans-serif;
   font-size:16px;line-height:1.85;
   font-feature-settings:"palt" 1;
 }
 .wrap{max-width:760px;margin:0 auto;padding:28px 18px 80px}
-[id]{scroll-margin-top:72px}
-
-/* ── アプリ上部バー ── */
-.appbar{position:sticky;top:0;z-index:20;width:100%;max-width:100%;overflow:hidden;background:#102f52;color:#fff;box-shadow:0 3px 12px rgba(0,0,0,.16)}
-.appbar-inner{display:flex;align-items:center;width:min(100%,796px);min-width:0;height:60px;margin:0 auto;padding:7px 18px;gap:12px}
-.app-title{display:flex;align-items:baseline;min-width:0;gap:10px}
-.app-title .kicker{flex:0 0 auto;color:#d3dde8;font-size:10px;font-weight:700;letter-spacing:.15em}
-.app-title strong{min-width:0;overflow:hidden;color:#fff;font-size:14px;white-space:nowrap;text-overflow:ellipsis}
-.app-actions{display:flex;flex:0 0 auto;gap:6px;margin-left:auto}
-.app-actions a,.app-actions button{display:grid;place-items:center;height:44px;min-width:44px;margin:0;border:0;border-radius:10px;padding:0 12px;background:rgba(255,255,255,.12);color:#fff;font:700 12px/1 inherit;text-decoration:none;cursor:pointer}
-.app-actions a:hover,.app-actions button:hover{background:rgba(255,255,255,.2)}
-.app-actions a:focus-visible,.app-actions button:focus-visible{outline:3px solid var(--marker);outline-offset:2px}
 
 /* ── 表紙 ── */
 .cover{border-bottom:4px double var(--ai);padding-bottom:18px;margin-bottom:26px}
@@ -119,65 +103,13 @@ td.n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
 .words{columns:2;column-gap:24px;font-size:14.5px;line-height:1.95;padding-left:1.2em}
 .colophon{display:block;border-top:2px solid var(--ai);margin-top:44px;padding-top:12px;font-size:12px;color:var(--sub);text-align:right}
 
-@media screen and (max-width:600px){
-  body{font-size:15px;line-height:1.75;touch-action:pan-y}
-  .appbar-inner{height:58px;padding:7px 16px 7px 8px;gap:8px}
-  .app-title{display:block}
-  .app-title .kicker{display:block;margin-bottom:1px;font-size:8px;line-height:1.2}
-  .app-title strong{display:block;max-width:100%;font-size:13px;line-height:1.35}
-  .app-actions a,.app-actions button{height:44px;padding:0 10px}
-  .wrap{width:100%;max-width:100%;padding:18px 18px 64px 12px;overflow-x:clip}
-  .cover{padding-bottom:14px;margin-bottom:22px}
-  .cover h1{font-size:24px;line-height:1.4;overflow-wrap:anywhere}
-  .cover .lead{font-size:12.5px;line-height:1.65}
-  nav.toc{padding:12px 13px;margin-bottom:28px}
-  nav.toc h2{margin-bottom:6px}
-  nav.toc ol{padding-left:1.35em;font-size:13px;line-height:1.55}
-  nav.toc li{padding:0}
-  nav.toc a{display:block;max-width:100%;padding:5px 0;white-space:normal;overflow-wrap:anywhere}
-  h2.ch{margin:40px 0 6px;font-size:20px;line-height:1.45;overflow-wrap:anywhere}
-  .chlead{margin-bottom:20px;font-size:13px;line-height:1.7}
-  .best{padding:14px 12px 8px;margin-bottom:30px}
-  .best h2{font-size:18px;line-height:1.5}
-  .best .sub{font-size:12px}
-  .best ol{padding-left:1.45em;font-size:14px;line-height:1.7}
-  .best li{margin-bottom:6px}
-  .gen{padding-top:13px;margin-bottom:17px}
-  .gen h3{font-size:16.5px;line-height:1.55}
-  .gen p{font-size:14px;overflow-wrap:anywhere}
-
-  .pt{display:grid;grid-template-columns:24px minmax(0,1fr);column-gap:6px;min-width:0;margin:0 0 27px;padding-left:0}
-  .pt>.no{position:static;grid-column:1;width:auto;text-align:right;font-size:17px;line-height:1.55}
-  .pt>h3{grid-column:2;min-width:0;margin:0 0 7px;font-size:16.5px;line-height:1.55;overflow-wrap:anywhere}
-  .pt>:not(.no):not(h3){grid-column:1/-1;min-width:0;max-width:100%}
-  .pt p,.pt ul,.pt li{font-size:14px;overflow-wrap:anywhere}
-  .pt ul{padding-left:1.25em}
-  .ex{max-width:100%;padding:8px 9px;font-size:13.5px;line-height:1.7;overflow-wrap:anywhere}
-  .cir{-webkit-box-decoration-break:clone;box-decoration-break:clone}
-
-  table{width:100%;max-width:100%;table-layout:fixed;font-size:12.5px;line-height:1.55}
-  th,td,td.n{min-width:0;padding:6px 6px;white-space:normal;overflow-wrap:anywhere;word-break:normal;vertical-align:top}
-  table.response-table th:first-child,table.response-table td:first-child{width:42%}
-  table.response-table th:nth-child(2),table.response-table td:nth-child(2){width:58%}
-  .apx{max-width:100%;padding:13px 11px 7px;margin-bottom:22px;overflow-wrap:anywhere}
-  .apx h3{font-size:16px;line-height:1.55;overflow-wrap:anywhere}
-  .apx p,.apx li{font-size:14px;overflow-wrap:anywhere}
-  .apx ol,.apx ul{padding-left:1.25em}
-  .words{columns:1;font-size:14px;line-height:1.8}
-  .colophon{font-size:11px;line-height:1.6}
-}
-
-@media screen and (max-width:480px){
-  table.apx-logic{display:block;width:100%;border:0;border-collapse:separate;background:transparent;font-size:13px}
-  table.apx-logic>tbody{display:block;width:100%}
-  table.apx-logic tr{display:block;width:100%;margin:0 0 11px;border:1px solid var(--rule);background:#fff}
-  table.apx-logic tr:first-child{display:none}
-  table.apx-logic td{display:block;width:100%!important;border:0!important;padding:8px 9px}
-  table.apx-logic td:first-child{background:var(--ai);color:#fff;font-size:14px;font-weight:700}
-  table.apx-logic td:nth-child(n+2){border-top:1px solid var(--rule)!important}
-  table.apx-logic td:nth-child(n+2)::before{display:block;margin:0 0 4px;color:var(--shu);font-size:10.5px;font-weight:700;letter-spacing:.06em}
-  table.apx-logic td:nth-child(2)::before{content:attr(data-label)}
-  table.apx-logic td:nth-child(3)::before{content:attr(data-label)}
+@media (max-width:520px){
+  body{font-size:15.5px}
+  .wrap{padding:20px 14px 60px}
+  .cover h1{font-size:24px}
+  .pt{padding-left:40px}
+  .pt .no{width:30px;font-size:17px}
+  .words{columns:1}
 }
 @media print{
   :root{
@@ -189,20 +121,20 @@ td.n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
     --rule:#d8d8d8;
     --sub:#626262;
   }
-  @page{size:A4;margin:12mm 13mm}
-  body{background:#fff;font-size:10.5pt;line-height:1.48}
+  @page{size:A4;margin:14mm 13mm}
+  body{background:#fff;font-size:11pt;line-height:1.55}
   .wrap{max-width:none;padding:0}
   a{color:inherit;text-decoration:none;border:none}
 
-  /* 印刷時は項目を分割可能にし、見出しだけの取り残しを避ける */
-  h2.ch{font-size:14pt;margin:12px 0 4px;padding-bottom:4px;break-after:avoid}
-  .chlead{font-size:10pt;margin:0 0 9px}
-  .pt{margin:0 0 7px;break-inside:auto}
+  /* 章はページを変えない。項目の途中だけ改ページを避ける */
+  h2.ch{font-size:14pt;margin:16px 0 4px;padding-bottom:4px;break-after:avoid}
+  .chlead{font-size:10pt;margin:0 0 12px}
+  .pt{margin:0 0 11px;break-inside:avoid}
   .pt .no{font-size:14pt;top:0}
-  .pt h3{font-size:11.5pt;margin:0 0 2px;break-after:avoid}
-  .pt p{font-size:10.5pt;margin:0 0 3px}
-  .pt ul{font-size:10.5pt;margin:2px 0 3px}
-  .ex{font-size:10pt;padding:4px 9px;margin:4px 0 2px;break-inside:avoid}
+  .pt h3{font-size:11.5pt;margin:0 0 2px}
+  .pt p{font-size:11pt;margin:0 0 4px}
+  .pt ul{font-size:11pt;margin:2px 0 4px}
+  .ex{font-size:10pt;padding:6px 9px;margin:5px 0 3px;break-inside:avoid}
   .ex .lbl{font-size:9pt}
 
   .cover{padding-bottom:10px;margin-bottom:12px}
@@ -218,7 +150,7 @@ td.n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
   .best ol{font-size:10.5pt;line-height:1.6}
   .best li{margin-bottom:2px;break-inside:avoid}
 
-  .gen{padding-top:7px;margin-bottom:6px}
+  .gen{padding-top:8px;margin-bottom:8px}
   .gen h3{font-size:12pt;margin:0 0 3px}
   .gen p{font-size:11pt;margin:0 0 3px}
 
@@ -226,7 +158,7 @@ td.n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
   th,td{padding:3px 6px}
   th{background:#eeeeee}
 
-  .apx{padding:9px 14px 4px;margin-bottom:9px;break-inside:auto}
+  .apx{padding:10px 14px 4px;margin-bottom:14px;break-inside:auto}
   .apx h3{break-after:avoid;font-size:12pt;margin:0 0 5px}
   .apx p{break-inside:avoid}
   .apx ol,.apx ul{font-size:10.5pt}
@@ -236,159 +168,606 @@ td.n{white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
   .words{font-size:10pt;line-height:1.7}
 
   .colophon{font-size:9pt;margin-top:16px;padding-top:6px}
-  .appbar{display:none!important}
 }
-
-@media print{.chlead{break-after:avoid}.pt p,.gen p{orphans:2;widows:2}.best .sub{font-size:9pt;line-height:1.4;margin-bottom:7px}.colophon{font-size:8pt;text-align:left;line-height:1.5;margin-top:12px}}
-
-/* BEST20: number, topic, and explanation have separate columns. */
-.best ol{list-style:none;padding-left:0;counter-reset:best-item}
-.best li{display:grid;grid-template-columns:1.7em 4em minmax(0,1fr);gap:.6em;counter-increment:best-item;padding:5px 0;margin:0;border-bottom:1px solid var(--rule);align-items:start}
-.best li:last-child{border-bottom:0}
-.best li::before{content:counter(best-item);text-align:right;color:var(--sub);font-variant-numeric:tabular-nums}
-.best .tag{font-size:inherit;font-weight:700;margin:0;color:var(--ai)}
-.best .best-text{min-width:0}
-@media print{
-  #apx{break-before:page;page-break-before:always;margin-top:0}
-  .best ol{font-size:9.5pt;line-height:1.42}
-  .best li{padding:3px 0;break-inside:avoid}
-}
-
-
-@media print{.gen h3{break-after:avoid}.ex{break-inside:auto;orphans:2;widows:2}}
 </style>
 </head>
 <body>
-<header class="appbar" aria-label="教材メニュー">
-  <div class="appbar-inner">
-    <div class="app-title"><span class="kicker">JUKEN CAMP</span><strong>国語読解バイブル</strong></div>
-    <nav class="app-actions" aria-label="クイック操作">
-      <a href="#toc">目次</a>
-      <button type="button" onclick="window.print()" aria-label="この教材を印刷">印</button>
-    </nav>
-  </div>
-</header>
-<div class="wrap" id="top">
-<header class="cover"><div class="eyebrow">JUKEN CAMP</div><h1>国語読解・完全攻略バイブル</h1><p class="lead">中学生の現代文読解｜本文を読む → 根拠を見つける → 正解を作る</p></header>
-<nav class="toc" id="toc"><h2>もくじ</h2><ol>
-<li><a href="#best">まずこれだけ覚えろ！BEST 20／3大原則</a></li>
-<li><a href="#ch1">第1章　読み違いを防ぐ　1〜6</a></li>
-<li><a href="#ch2">第2章　論説文の主張をつかむ　7〜12</a></li>
-<li><a href="#ch3">第3章　小説・随筆を根拠から読む　13〜18</a></li>
-<li><a href="#ch4">第4章　設問に答える　19〜28</a></li>
-<li><a href="#ch5">第5章　答案を仕上げ、次の得点につなげる　29〜32</a></li>
-<li><a href="#apx">巻末付録</a></li>
-</ol></nav>
-<section class="best" id="best"><h2>まずこれだけ覚えろ！BEST 20</h2><p class="sub">1〜3は次の3大原則に対応。括弧内は本文の解説番号で、ページ番号ではない。</p><ol>
-<li><span class="tag">根拠</span><span class="best-text"><b>答えの根拠は本文。</b>「自分なら」より「どこにそう書いてあるか」。<a href="#p30" class="ref" data-refs="30">（30）</a></span></li>
-<li><span class="tag">主張</span><span class="best-text">筆者の言いたいことは<b>「形を変えて何度も出てくる」</b>。共通する考えを拾う。<a href="#p7" class="ref" data-refs="7">（7）</a></span></li>
-<li><span class="tag">根拠探し</span><span class="best-text">傍線部は<b>含まれる一文と前後</b>から読み、足りない根拠をたどる。<a href="#p20" class="ref" data-refs="20">（20）</a></span></li>
-<li><span class="tag">設問</span><span class="best-text"><b>「何を答えるか」を決めてから探す。</b>理由・意味・気持ちを取り違えない。<a href="#p19" class="ref" data-refs="19">（19）</a></span></li>
-<li><span class="tag">一文</span><span class="best-text">長い文は<b>「誰が・何が／何を／どうした」</b>を結び直す。<a href="#p1" class="ref" data-refs="1">（1）</a></span></li>
-<li><span class="tag">指示語</span><span class="best-text">「これ・それ」は、<b>中身に置き換えて文が通るか</b>確かめる。<a href="#p2" class="ref" data-refs="2">（2）</a></span></li>
-<li><span class="tag">逆接</span><span class="best-text">「しかし」の前後を比べ、<b>どの考え・予想を切り返したか</b>を読む。<a href="#p4" class="ref" data-refs="4">（4）</a></span></li>
-<li><span class="tag">具体例</span><span class="best-text">具体例を読んだら、<b>「この例で何を伝えたい？」</b>とまとめに戻る。<a href="#p8" class="ref" data-refs="8">（8）</a></span></li>
-<li><span class="tag">対比</span><span class="best-text">対比は<b>「何と何を、何について比べたか」</b>をそろえる。<a href="#p9" class="ref" data-refs="9">（9）</a></span></li>
-<li><span class="tag">意見</span><span class="best-text"><b>一般論・他人の意見と、筆者の考えを分ける。</b><a href="#p10" class="ref" data-refs="10">（10）</a></span></li>
-<li><span class="tag">理由</span><span class="best-text">「なぜか」は、<b>その理由だから傍線部のことになるか</b>確かめる。<a href="#p22" class="ref" data-refs="22">（22）</a></span></li>
-<li><span class="tag">意味</span><span class="best-text">「どういうことか」は、<b>指示語・比喩・抽象語を具体的に言い直す。</b><a href="#p21" class="ref" data-refs="21">（21）</a></span></li>
-<li><span class="tag">選択肢</span><span class="best-text">選択肢は<b>単語の一致より、意味とつながりの一致</b>で選ぶ。<a href="#p23" class="ref" data-refs="23">（23）</a></span></li>
-<li><span class="tag">消去法</span><span class="best-text">誤答は<b>本文と違う箇所、本文から言えない箇所</b>を特定して消す。<a href="#p23" class="ref" data-refs="23">（23）</a></span></li>
-<li><span class="tag">二択</span><span class="best-text">二択で迷ったら、<b>二つの違う部分だけを本文と照合</b>する。<a href="#p24" class="ref" data-refs="24">（24）</a></span></li>
-<li><span class="tag">心情</span><span class="best-text">小説は<b>出来事・言動・人物の願い</b>を結んで気持ちを読む。<a href="#p13" class="ref" data-refs="13,14">（13・14）</a></span></li>
-<li><span class="tag">変化</span><span class="best-text">心情の変化は<b>変化前 → きっかけ → 変化後</b>を押さえる。<a href="#p15" class="ref" data-refs="15">（15）</a></span></li>
-<li><span class="tag">記述</span><span class="best-text">記述は<b>必要な内容をそろえてから、一文にまとめる。</b><a href="#p25" class="ref" data-refs="25">（25）</a></span></li>
-<li><span class="tag">抜き出し</span><span class="best-text">抜き出しは<b>意味で探す → 範囲を決める → 字数を確かめる。</b><a href="#p26" class="ref" data-refs="26">（26）</a></span></li>
-<li><span class="tag">復習</span><span class="best-text">解き直しでは<b>正解の根拠と、自分の誤りの理由</b>を説明する。<a href="#p32" class="ref" data-refs="32">（32）</a></span></li>
-</ol></section>
-<h2 class="ch" id="gen">国語読解の「3大原則」</h2>
-<div class="gen"><h3>《大原則1》答えの根拠は「本文の中」にある。</h3><p>本文に書かれた言葉と、そのつながりから答える。心情のように答えの言葉が直接なくても、描写を結べば説明できる。資料付きの問題では資料も根拠にする。自分の意見を求められたら、本文の理解を踏まえて自分の理由を書く。</p></div>
-<div class="gen"><h3>《大原則2》筆者の言いたいことは「形を変えて何度も出てくる」。</h3><p>論説文では、同じ考えを説明・具体例・言い換えで伝える。<b>同じ単語の回数より、違う表現に共通する考え</b>を見る。次の三つを結んでみよう。</p><div class="ex"><b>主張</b>　「少しずつでも続けることが力になる。」<br><b>具体例</b>　「毎日五分音読したら、長い英文も読めるようになった。」<br><b>言い換え</b>　「小さな積み重ねが成長を生む。」</div><p>「少しずつ続ける」は、例では「毎日五分音読する」に当たり、「小さな積み重ね」と言い換えられている。「力になる」は、例では「長い英文も読めるようになる」であり、「成長」に当たる。</p><p><b>三つを結ぶと、筆者が伝えたいのは「少しの努力でも、続けて積み重ねることが力を伸ばす」という考えだと分かる。</b>「英語の音読」だけが話の中心なのではなく、音読を例にして「継続の大切さ」を伝えている。反対意見が出てきたら、筆者自身の考えと区別する。</p></div>
-<div class="gen"><h3>《大原則3》答えの根拠は、まず傍線部の前後から探す。</h3><p>傍線部について問われたら、<b>傍線部だけでなく、それを含む一文と前後の文を読む。</b>理由・指示語の中身・気持ちのきっかけなどが、近くで説明されていることが多い。問われた内容に合う根拠を結び、答えにする。</p><div class="ex"><b>本文</b>　「一人で発表するのが不安だった。友人が『一緒に出よう』と言ってくれた。<u>私はほっとした。</u>」<br><b>問</b>　なぜ「ほっとした」のか。<br><b>根拠の結び方</b>　前の二文から「一人で発表する不安」と「友人が一緒に出てくれること」を結ぶ。<br><b>答え</b>　一人で発表するのが不安だったが、友人が一緒に出てくれると分かったから。</div><p><b>前後だけで根拠がそろわなければ、指示語や同じ話題をたどり、離れた箇所まで探す。</b>「必ず前後だけに答えがある」という決まりではない。文章全体の主張を問う問題では、全文を結んで考える。</p></div>
-<div class="apx"><h3>この一冊の使い方</h3><p>まずBEST20で読むとき・解くときの着眼点をつかみ、各項目の短い例で「どこを根拠に、どう考えるか」を確かめる。学校の問題や過去問で迷ったら、該当する項目や巻末付録に戻ろう。<b>解き方を知るだけでなく、目の前の本文で使うための一冊</b>として活用する。</p></div>
-<h2 class="ch" id="ch1">第1章　読み違いを防ぐ</h2><p class="chlead">一文の意味があいまいなときに使う。すべての文を文法問題のように分解する必要はない。</p>
-<div class="pt" id="p1"><span class="no">1</span><h3>長い文は「誰が・何が／何を／どうした」を結ぶ。</h3><p>人物や説明が多く、何が起きたか分からなくなったら、文末の述語から「誰が？」「何を？」と戻る。これが主語と述語を押さえる使い方。「どうだ」「何だ」という状態・性質も読み、主語が省かれていたら前後から補う。<b>骨組みを見つけたら、理由・対象・条件も戻して意味を取る。</b></p><div class="ex"><b>本文</b>　父に反対されても計画を変えなかった姉を、私は頼もしく思った。<br><b>問</b>　誰が、誰を、どう思ったか。<br><b>読み方</b>　私は → 姉を → 頼もしく思った。「父に反対されても計画を変えなかった」は姉の説明。<br><b>答え</b>　私が姉を頼もしく思った。<br><b>誤答の理由</b>　「父が姉を頼もしく思った」は、感情を持った人物の取り違え。理由を聞かれたら「父に反対されても計画を変えなかったから」まで必要。</div></div>
-<div class="pt" id="p2"><span class="no">2</span><h3>指示語は、中身を入れ直して確かめる。</h3><p>まず直前を探し、物・行為・出来事のどれを指すかを考える。候補を「これ・それ」の位置に入れ、後ろの文とつながるか読む。<b>近くの名詞を一つ拾うだけで終わらない。</b>後ろで中身が説明される場合もある。</p><div class="ex"><b>本文</b>　分からない言葉を調べ、その言葉を使って短文を書く。この習慣が語彙を増やす。<br><b>問</b>　「この習慣」とは何か。<br><b>答え</b>　分からない言葉を調べ、その言葉を使って短文を書くこと。<br><b>誤答の理由</b>　「言葉」は習慣ではない。「調べること」だけでは、繰り返す行為の後半が抜ける。</div></div>
-<div class="pt" id="p3"><span class="no">3</span><h3>否定・限定・程度を残して読む。</h3><p>「ない」「だけ」「すべて」「場合がある」「少し」が何にかかるかを確かめる。要約や選択肢でも、その範囲と強さを保つ。<b>「必ず〜とは限らない」は「〜でない場合もある」という意味</b>で、全面否定にはならない。</p><div class="ex"><b>本文</b>　話し合っても、必ず意見が一致するとは限らない。<br><b>合う説明</b>　話し合っても、意見が一致しない場合がある。<br><b>合わない説明</b>　話し合っても、意見は一致しない。<br><b>判定</b>　後者は、一致する場合まで否定している。「一致しないこともある」と範囲を保つ。</div></div>
-<div class="pt" id="p4"><span class="no">4</span><h3>「しかし」は、前後の何が食い違うかを見る。</h3><p>逆接の後ろには、前の考えへの反論や予想に反する展開が来る。<b>前の内容 → 普通なら予想すること → 実際の後ろの内容</b>を確かめる。後ろは注意して読む場所だが、それだけで筆者の本音や文章全体の主張とは決めない。</p><div class="ex"><b>本文</b>　練習では一度も失敗しなかった。しかし、本番では途中で言葉が出なくなった。<br><b>問</b>　「しかし」は何を結んでいるか。<br><b>答え</b>　練習では成功していたことと、本番では失敗したこと。<br><b>使い方</b>　「練習で成功 → 本番でも成功しそう」という予想が崩れた。この二文から「筆者は練習を無意味だと考える」とは言えない。</div></div>
-<div class="pt" id="p5"><span class="no">5</span><h3>「同じ内容を別の形で説明した部分」を結ぶ。</h3><p>「つまり・すなわち」は言い換えの手がかり。接続語がなくても、何を説明しているかをたどる。具体例とまとめ、本文と選択肢の言い換えを結ぶ読み方を、ここでは<b>イコールの関係</b>と呼ぶ。</p><div class="ex"><b>本文</b>　他者の立場に立つとは、相手が置かれた状況を想像して考えることだ。<br><b>問</b>　「他者の立場に立つ」の説明として合うものは。<br>ア　相手と同じ意見に変える。　イ　相手の事情を想像して考える。<br><b>正解</b>　イ。「相手が置かれた状況を想像する」を「相手の事情を想像する」と言い換えている。アは、理解することを意見への賛成に変えてしまっている。</div></div>
-<div class="pt" id="p6"><span class="no">6</span><h3>理由と結果は「AだからB」でつなぐ。</h3><p>「なぜなら」の後ろが理由、「だから」の後ろが結果や判断。接続語がなくても、このつながりを試す。<b>前に起きた出来事が、必ず原因とは限らない。</b>本文に理由として結び付けられる説明があるかを見る。</p><div class="ex"><b>本文</b>　部屋の暑さで集中できない。私は窓を開けた。遠くで犬が鳴いた。暑さがこもっていた部屋に風が入った。<br><b>問</b>　窓を開けた理由として本文から考えられるものは。<br><b>答え</b>　部屋にこもった暑さを和らげるため。<br><b>誤答の理由</b>　「犬が鳴いたから」は、出来事の順序も違い、窓を開けた理由として本文に結び付いていない。</div></div>
-<h2 class="ch" id="ch2">第2章　論説文の主張をつかむ</h2><p class="chlead">「何について、筆者は何を伝えようとしているか」を一文にする。</p>
-<div class="pt" id="p7"><span class="no">7</span><h3>主張は、繰り返される考えから見つける。</h3><p>はじめの問題提起、途中のまとめ、終わりの結論を結ぶ。<b>話題の名前だけでなく、それについての筆者の判断</b>まで読む。「大切だ・必要だ・〜べきだ」は手がかりだが、決まった語がなくても主張はある。</p><div class="ex"><b>本文の流れ</b>　「他人の意見に耳を傾けたい」→ 話し合いで自分の誤解に気づいた例 →「異なる考えは、自分の見方を広げる入口だ」。<br><b>問</b>　筆者の言いたいことは。<br><b>答え</b>　自分の見方を広げるために、異なる意見に耳を傾けることが大切だ。<br><b>誤答の理由</b>　「話し合いについて」は話題だけ。「他人の意見が常に正しい」は本文を強めすぎる。</div></div>
-<div class="pt" id="p8"><span class="no">8</span><h3>具体例は「何を示す例か」を言う。</h3><p>人名や出来事の細部に引っ張られたら、例の前後のまとめを探す。<b>例の出来事 → そこで示された性質・考え</b>へ一段まとめる。何を示すかは文脈で決め、例だけから自由な教訓を作らない。</p><div class="ex"><b>本文</b>　道具の価値は使い方でも変わる。同じタブレットでも、答えを写すだけに使う人と、間違いの原因を調べる人とでは、得られる学びが違う。<br><b>問</b>　タブレットの例は、何を説明するためか。<br><b>答え</b>　同じ道具でも、使い方によって得られる価値が変わること。<br><b>誤答の理由</b>　「タブレットは便利だ」は、この例が比べている使い方の違いを落としている。</div></div>
-<div class="pt" id="p9"><span class="no">9</span><h3>対比は、同じ観点でAとBを並べる。</h3><p>「一方・それに対して・AではなくB」に注目する。比べる観点を決め、AとBそれぞれの特徴を拾う。<b>どちらを重視するか、両方を認めるか</b>は筆者の結論から判断する。</p><div class="ex"><b>本文</b>　速さを優先すれば多く処理できるが、見落としも増えやすい。慎重さを優先すれば時間はかかるが、誤りを確かめやすい。仕事の目的に応じた使い分けが必要だ。<br><b>整理</b>　処理量・時間で比べると、速さ重視は多く処理でき、慎重さ重視は時間がかかる。正確さで比べると、速さ重視は見落としが増えやすく、慎重さ重視は誤りを確かめやすい。<br><b>主張</b>　目的に応じて使い分けること。<br><b>誤答の理由</b>　「慎重であるほどよい」は、AとBを認めた結論を一方だけに変えている。</div></div>
-<div class="pt" id="p10"><span class="no">10</span><h3>「誰の意見か」を分けて読む。</h3><p>「〜と言われる・ある人は〜と言う」は、筆者が紹介した意見。続く賛成・反論・補足を読んで、筆者との関係を決める。<b>引用や一般論を、そのまま筆者の結論にしない。</b></p><div class="ex"><b>本文</b>　「失敗は避けるべきだ」と言う人もいる。確かに、同じ失敗の繰り返しは望ましくない。しかし、初めての挑戦で生じる失敗まで恐れていては、学べることが少なくなる。<br><b>問</b>　筆者の考えに合うものは。<br><b>答え</b>　初めての挑戦で生じる失敗まで恐れるべきではない。<br><b>誤答の理由</b>　「すべての失敗を避けるべきだ」は紹介された意見。「どんな失敗もよい」も筆者の譲歩を無視する。</div></div>
-<div class="pt" id="p11"><span class="no">11</span><h3>段落の役割を、前後との関係でつかむ。</h3><p>段落を読んだら、「問い・主張・理由・例・反論・まとめ」のどの働きかを考える。<b>内容の要約に加えて、なぜここに置かれたか</b>を見る。段落には複数の働きがある場合もある。</p><div class="ex"><b>構成</b>　第1段落「なぜ人は記録するのか」→ 第2段落「忘れないため」→ 第3段落「記録を見返して考えが変わった経験」→ 第4段落「記録には自分の考えを更新する働きもある」。<br><b>問</b>　第3段落の役割は。<br><b>答え</b>　記録が考えを更新するという第4段落の説明を、経験によって具体的に示す。<br><b>誤答の理由</b>　「第2段落を全面否定する」は誤り。「忘れない」働きも認めたうえで説明を加えている。</div></div>
-<div class="pt" id="p12"><span class="no">12</span><h3>要旨・要約は、主張を中心に必要な関係を残す。</h3><p>主張を問われたら、筆者が最も伝えたい考えを答える。文章全体の要約なら、指定字数に応じて問題提起・理由・対比も残す。<b>具体例を全部並べたり、最後の一文だけを機械的に写したりしない。</b></p><div class="ex"><b>本文の骨格</b>　便利さだけで道具を選ぶと、目的に合わないことがある → 学習道具の例 → 自分の目的に合うか確かめて選ぶ必要がある。<br><b>要約例</b>　道具は便利さだけで選ぶと目的に合わないことがあるため、自分の目的に合うか確かめて選ぶ必要がある。<br><b>確かめ方</b>　話題＝道具の選択、理由＝便利さだけでは目的に合わない場合、主張＝目的との適合を確かめる。</div></div>
+<div class="wrap">
 
-<h2 class="ch" id="ch3">第3章　小説・随筆を根拠から読む</h2><p class="chlead">「自分ならこう感じる」から離れ、その人物の状況と描写から答える。</p>
-<div class="pt" id="p13"><span class="no">13</span><h3>まず「状況・関係・願い」を押さえる。</h3><p>場面の冒頭や注を読み、誰が何を望み、何が妨げになっているかを確かめる。<b>同じ動作でも、直前の出来事と人物の願いによって意味が変わる。</b></p><div class="ex"><b>本文</b>　代表に選ばれたかった健太は、別の生徒の名前が呼ばれると、拍手をしながら膝の上のこぶしを握った。<br><b>問</b>　健太の気持ちを説明せよ。<br><b>答え</b>　拍手で祝意を示しながらも、自分が代表になれなかった悔しさを感じている。<br><b>根拠</b>　願い＝代表になりたい。出来事＝他の生徒が選ばれた。動作＝拍手とこぶし。拍手は祝意を示す行動だが、心から喜んでいるとは限らない。代表になりたい願いと、こぶしを握る反応を結んで悔しさを読む。</div></div>
-<div class="pt" id="p14"><span class="no">14</span><h3>心情は「出来事」と「反応」を組み合わせる。</h3><p>行動・表情・会話・内面の言葉を拾い、何への反応かを結ぶ。気持ちの説明を求められたら、<b>描写を写すだけでなく、気持ちの言葉に直す。</b>理由まで求められたら、その出来事も書く。</p><div class="ex"><b>本文</b>　「一緒に発表しよう」と友人が言った。美咲は肩の力を抜き、「ありがとう」と小さく答えた。<br><b>問</b>　美咲はどのような気持ちか。<br><b>答え</b>　友人が一緒に発表してくれると分かり、ほっとしている。<br><b>誤答の理由</b>　「肩の力を抜いた」は動作だけ。「発表が楽しみで仕方ない」は、本文の反応以上に強めた解釈。</div></div>
-<div class="pt" id="p15"><span class="no">15</span><h3>心情の変化は「前・きっかけ・後」で答える。</h3><p>前後の行動や言葉を対にして比べる。間にある出来事が、人物の受け止め方をどう変えたかを見る。<b>「不安から安心へ」だけでは足りない設問では、何についての不安かも具体化する。</b></p><div class="ex"><b>本文</b>　転校生の私は、話しかける勇気が出ず、休み時間も一人でいた。隣の席の子が、私の読んでいた本を見て「私も好き」と笑った。私は初めて自分から次の巻の話をした。<br><b>答え方</b>　クラスになじめるか不安だったが、同じ本を好きな子がいると分かり、親しみを感じて話しかけられるようになった。<br><b>誤答の理由</b>　「本が好きになった」は、変わったものを取り違えている。</div></div>
-<div class="pt" id="p16"><span class="no">16</span><h3>セリフと本心のずれは、周囲の描写で確かめる。</h3><p>強がり・遠慮・ためらいは、言葉だけでは決められない。発言の直前と直後、相手との関係を確かめる。<b>沈黙や呼び方の変化も、何への反応かを読む。</b></p><div class="ex"><b>本文</b>　「もう平気」と弟は言った。しかし、母が立ち上がると、すぐにその袖をつかんだ。<br><b>問</b>　弟の気持ちとして考えられるものは。<br><b>答え</b>　平気だと言いながらも、母にそばにいてほしいと思っている。<br><b>根拠</b>　母が離れようとしたときの「袖をつかんだ」。セリフだけから「不安はなくなった」としない。</div></div>
-<div class="pt" id="p17"><span class="no">17</span><h3>情景・比喩は、人物がどう見ているかを読む。</h3><p>同じ景色の見え方が変わったら、その前の出来事を確かめる。比喩は、たとえたものの特徴を人物の状況に戻す。<b>雨＝悲しみ、晴れ＝喜びと固定しない。</b></p><div class="ex"><b>本文</b>　友人との誤解が解けた帰り道、朝は灰色にしか見えなかった海が、幾重もの青を重ねていた。<br><b>問</b>　海の描写には、どのような心情が表れているか。<br><b>答え</b>　誤解が解けて心が軽くなり、周囲の景色を豊かに感じている。<br><b>誤答の理由</b>　「天候の回復を喜んでいる」は、本文にない天候の変化を加えている。</div></div>
-<div class="pt" id="p18"><span class="no">18</span><h3>随筆は「体験」と「そこから得た考え」を結ぶ。</h3><p>出来事の順序と気持ちを押さえ、筆者が後からどう受け止めたかを読む。結末で以前の出来事を振り返っていたら、その見方の変化に注目する。<b>体験の紹介だけで、文章の中心を終わらせない。</b></p><div class="ex"><b>本文の流れ</b>　祖父が壊れた椅子を直す → 買えばよいのにと思う → 修理を手伝い、傷ごとに思い出を聞く → 椅子を見る目が変わる。<br><b>問</b>　筆者が体験を通して気づいたことは。<br><b>答え</b>　物には機能だけでなく、使ってきた人の思い出も重なっていること。<br><b>根拠の結び方</b>　最初の「買えばよい」は椅子を機能で見ていた考え。傷にまつわる思い出を聞いた後は、祖父が使ってきた時間も椅子の価値だと気づいている。<br><b>注意</b>　「古い物はすべて新しい物より優れている」と一般化しない。</div></div>
-<h2 class="ch" id="ch4">第4章　設問に答える</h2><p class="chlead">基本の順序は「問いを決める → 根拠を探す → 答えを作る → 照合する」。</p>
-<div class="pt" id="p19"><span class="no">19</span><h3>設問の最後まで読み、答える内容と条件を決める。</h3><p>理由・意味・心情・変化・表現の効果のどれを答えるか確認する。選択・記述・抜き出しの別、字数・指定語・範囲にも印を付ける。<b>「適切でないもの」は誤りを選ぶ問い</b>と確かめる。</p><div class="ex"><b>設問</b>　「うれしかった」とあるが、なぜか。本文中の言葉を使って三十字以内で説明せよ。<br><b>作業</b>　探すもの＝うれしくなった理由。答え方＝本文の言葉を使った説明。上限＝三十字。<br><b>誤答の理由</b>　「とても喜んでいたから」は気持ちの言い直しにすぎず、理由になっていない。</div></div>
-<div class="pt" id="p20"><span class="no">20</span><h3>根拠は傍線部を入口に、意味のつながりで探す。</h3><p>まず傍線部を含む一文と前後を読む。「それ」があれば指す内容へ、「そのため」があれば原因へ進む。足りなければ同じ話題の箇所まで広げる。<b>前後の決まった行数だけで打ち切らない。</b>全体の主張は全文を対象にする。</p><div class="ex"><b>本文</b>　前の段落：計画を変更した事情。／傍線部の文：こうした事情から、私たちは出発を遅らせた。<br><b>問</b>　なぜ出発を遅らせたか。<br><b>探し方</b>　「こうした事情」の中身を前の段落へたどる。<br><b>誤答の理由</b>　すぐ後ろの「昼に到着した」を拾っても、それは遅らせた結果であって理由ではない。</div></div>
-<div class="pt" id="p21"><span class="no">21</span><h3>「どういうことか」は、傍線部の中身を具体化する。</h3><p>傍線部を意味のまとまりに分ける。指示語は中身へ、比喩は共通する特徴へ、抽象語は本文の具体的な説明へ置き換える。<b>問われた表現をそのまま繰り返さず、各部分を説明してつなぐ。</b></p><div class="ex"><b>本文</b>　発言前に全員が意見を紙に書いた。それが、黙っていた生徒にも話し合いへの扉を開いた。<br><b>問</b>　後の一文はどういうことか。<br><b>材料</b>　それ＝意見を紙に書くこと。扉を開く＝参加しやすくすること。<br><b>答え</b>　意見を紙に書くことで、それまで黙っていた生徒も話し合いに参加しやすくなったということ。<br><b>不足例</b>　「扉が開いたということ」は比喩の説明ができていない。</div></div>
-<div class="pt" id="p22"><span class="no">22</span><h3>「なぜか」は、問われた判断や行動を生む理由を答える。</h3><p>傍線部を短く言い直し、本文から原因・事情・判断の根拠を集める。<b>「この理由だから、この行動・判断になる」</b>とつないで確認する。対比や予想が前提になっているなら、その前提も必要になる。</p><div class="ex"><b>本文</b>　自分より経験の浅い友人には、私がつまずく箇所は分からないと思っていた。ところが、友人はその箇所をすぐに言い当てた。私は驚いた。<br><b>問</b>　なぜ驚いたか。<br><b>答え</b>　自分より経験の浅い友人には分からないと思っていたのに、自分のつまずく箇所を的確に言い当てたから。<br><b>不足例</b>　「友人が教えたから」だけでは、予想との食い違いが伝わらない。</div></div>
-<div class="pt" id="p23"><span class="no">23</span><h3>選択肢は、意味のまとまりごとに本文と照合する。</h3><p>本文から答えの方向を考え、選択肢を「誰が／何を／なぜ／どうした」に分ける。<b>一部分が合っていても、理由や結論が違えば選ばない。</b>同じ単語がなくても、正確な言い換えなら合う。</p><div class="ex"><b>本文</b>　異なる意見を聞いたことで、自分の案の見落としに気づいた。そこで、計画の一部を直した。<br><b>問</b>　内容に合うものは。<br>ア　自分の案を否定されたため、計画全体を取りやめた。<br>イ　他の意見を手がかりに不足を見つけ、計画を部分的に改めた。<br>ウ　相手の案の方が優れていると分かり、その案をそのまま採用した。<br><b>正解</b>　イ。アは「全体を取りやめた」、ウは「そのまま採用した」が違う。イの「不足」「部分的に改めた」は本文の言い換え。</div></div>
-<div class="pt" id="p24"><span class="no">24</span><h3>二択になったら、違う部分だけを比べる。</h3><p>共通部分をいったん外し、理由・対象・程度など、分かれ目を本文と照合する。<b>「こちらの方が自然」だけで決めず、決め手となる一節を示す。</b></p><div class="ex"><b>本文</b>　すぐには賛成できなかったが、相手の事情を知り、その考えの理由をもっと理解しようと、もう一度話を聞くことにした。<br><b>二択</b>　ア　相手の考えを正しいと認めたので、話を聞いた。／イ　相手を理解するため、話を聞こうとした。<br><b>正解</b>　イ。「正しいと認めた」か「理解しようとした」かが違う。決め手は「理由をもっと理解しようと」。相手の考えを正しいと認めたとは書かれていない。</div></div>
-<div class="pt" id="p25"><span class="no">25</span><h3>記述は「必要な材料 → 関係 → 一文」の順に作る。</h3><p>先に字数を埋めようとせず、何を入れれば問いに答えられるか決める。本文の言葉を拾い、理由・対比・変化として結ぶ。<b>キーワードがあっても、誰が何をしたかが違えば正解にはならない。</b></p><div class="ex"><b>本文</b>　友人は私の失敗を責めず、改善の方法を一緒に考えてくれた。私はもう一度挑戦しようと思った。<br><b>問</b>　再挑戦しようと思った理由を説明せよ。<br><b>材料</b>　失敗を責めなかった／改善方法を一緒に考えてくれた。<br><b>答え</b>　友人が失敗を責めず、改善の方法を一緒に考えてくれたから。<br><b>不足例</b>　「友人、失敗、改善方法があったから」では関係が分からない。</div></div>
-<div class="pt" id="p26"><span class="no">26</span><h3>抜き出しは、意味を決めてから字数を数える。</h3><p>設問の内容に合う箇所を探し、文・節・語句のどのまとまりかを決める。本文の表記のまま写し、字数と指定範囲を確認する。<b>字数が合っても、問われた意味が欠けていたら選び直す。</b></p><div class="ex"><b>本文</b>　大切なのは、間違いの原因を自分で確かめることだ。<br><b>問</b>　何が大切だと述べているか。本文から十六字で抜き出せ。<br><b>答え</b>　間違いの原因を自分で確かめること<br><b>確認</b>　間1・違2・い3・の4・原5・因6・を7・自8・分9・で10・確11・か12・め13・る14・こ15・と16。「だ」や句点を足さない。</div></div>
-<div class="pt" id="p27"><span class="no">27</span><h3>空欄・文の挿入は、前にも後ろにもつながるか見る。</h3><p>接続語なら関係、指示語なら中身、共通語なら話題のつながりを確かめる。挿入文を候補の位置に入れ、<b>前の文 → 挿入文 → 後ろの文</b>を通して読む。</p><div class="ex"><b>本文</b>　①私は、調べても分からない言葉をノートに書いた。②先生の説明を聞くと、その言葉の意味が分かった。<br><b>挿入文</b>　翌日、そのノートを持って先生に質問した。<br><b>入る場所</b>　①と②の間。前からは「そのノート」が①のノートを受け、後ろへは「質問 → 先生の説明」とつながる。<br><b>確かめ方</b>　「ノートを書いた → 持って質問した → 説明を聞いた」という順序も合う。片側の同じ言葉だけで決めない。</div></div>
-<div class="pt" id="p28"><span class="no">28</span><h3>資料・複数の文章は、条件と立場をそろえて比べる。</h3><p>表は題・単位・対象・期間を確かめる。二つの文章は「何について、どう考えるか」をそれぞれ整理する。<b>資料の事実と、その事実から言える範囲を分ける。</b>意見文では、本文・資料の内容と自分の理由を結ぶ。</p><div class="ex"><b>資料</b>　図書室の貸出冊数：四月80冊、五月120冊。利用人数は不明。<br><b>言えること</b>　貸出冊数は40冊増え、四月の1.5倍になった。<br><b>言えないこと</b>　利用人数が1.5倍になった／読書好きが増えた。<br><b>理由</b>　一人が多く借りた可能性もあり、冊数だけでは人数や好みは分からない。数字にない内容を付け足さない。<br><b>二つの意見の例</b>　A「本の紹介を続けたい」。B「紹介を続け、読後に話し合う時間も設けたい」。<br><b>比べ方</b>　共通点は紹介の継続。Bは話し合いを追加しており、Aに反対しているわけではない。</div></div>
-<h2 class="ch" id="ch5">第5章　答案を仕上げ、次の得点につなげる</h2><p class="chlead">知っている解き方を、試験中に使える行動にする。</p>
-<div class="pt" id="p29"><span class="no">29</span><h3>字数調整は、必要な内容を残して行う。</h3><p>短すぎるときは、理由・対象・変化の前後が抜けていないか確認する。長すぎるときは、重複や問われていない例を削る。<b>「以内」は上限、「以上」は下限を守り、「程度」はその字数を目安にする。</b>句読点や小さい「っ・ゃ」なども通常は一字。数え方は問題の指示を優先する。</p><div class="ex"><b>長い答案</b>　私はとても不安な気持ちで心配していたが、友人に励ましてもらったことで、不安な気持ちが少し和らいだ。<br><b>整理した答案</b>　友人に励まされ、不安が少し和らいだ。<br><b>確認</b>　同じ気持ちの重複を削り、きっかけと変化、程度の「少し」を残した。字数を埋めるために本文にない理由は加えない。</div></div>
-<div class="pt" id="p30"><span class="no">30</span><h3>最後は「問い・根拠・条件」の三つで点検する。</h3><p>①聞かれた内容に答えたか、②本文がその答えを支えるか、③字数・範囲・指定語・語尾を守ったか。この順で読む。<b>答案の主語と述語、理由と結果がつながるか</b>も確かめる。</p><div class="ex"><b>本文</b>　健太は悔しかった。反論したかったが、声を上げると泣いてしまいそうで、黙っていた。<br><b>問</b>　なぜ健太は黙ったのか。<br><b>不十分な答案</b>　悔しい気持ちだったから。<br><b>点検と修正</b>　気持ちは合っているが、黙ることにつながる事情が抜けている。「反論したかったが、声を上げると泣いてしまいそうだったから」と、本文の根拠を結んで答える。</div></div>
-<div class="pt" id="p31"><span class="no">31</span><h3>本番は、戻れる読み方と時間配分をする。</h3><p>最初に大問・配点・記述量を見て、おおよその時間を決める。本文では中心の考え、対比、心情の転換に絞って印を付ける。<b>全行に線を引かず、設問で戻る場所が分かる印</b>にする。迷う問題は候補と根拠の位置を残し、解ける問題へ進む。</p><div class="ex"><b>使える印</b>　主張に線／対比するAとBを対応させる／心情が変わった出来事に印。<br><b>二択で止まったら</b>　「アとウ、違いは理由。第3段落を再確認」と残す。戻ったときに最初から迷い直さずに済む。時間を固定しすぎず、問題量に応じて調整する。</div></div>
-<div class="pt" id="p32"><span class="no">32</span><h3>復習では、誤答の原因を一つの行動に直す。</h3><p>正解を見たら閉じて、「どの部分が根拠で、なぜこの答えになるか」を説明する。自分の誤答がどこでずれたかを特定し、次の問題で行う確認を決める。<b>同じ問題を覚えただけで終わらず、別の文章でも試す。</b></p><div class="ex"><b>誤答</b>　本文の「ときには」を、選択肢の「必ず」と同じ意味だと思った。<br><b>原因</b>　範囲を強めた表現を見落とした。<br><b>次の行動</b>　選択肢の「すべて・必ず・だけ」と本文の範囲を照合する。<br><b>定着の確認</b>　別の問題で、強い語があっても本文と一致していれば選べることまで確かめる。</div></div>
+<header class="cover">
+  <div class="eyebrow">JUKEN CAMP</div>
+  <h1>国語読解・完全攻略バイブル</h1>
+  <p class="lead">現代文編（論説文・小説・随筆）　全74ポイント＋巻末付録</p>
+</header>
+
+<nav class="toc">
+  <h2>もくじ</h2>
+  <ol>
+    <li><a href="#best">まずこれだけ覚えろ！BEST 20</a></li>
+    <li><a href="#gen">国語読解の「3大原則」</a></li>
+    <li><a href="#ch1">第1章　文章の論理を追う　No.1〜11</a></li>
+    <li><a href="#ch2">第2章　論説文・評論文の読み方　No.12〜26</a></li>
+    <li><a href="#ch3">第3章　小説・随筆の読み方　No.27〜41</a></li>
+    <li><a href="#ch4">第4章　設問の解き方・選択肢の見抜き方　No.42〜64</a></li>
+    <li><a href="#ch5">第5章　表現技法を見抜く　No.65〜74</a></li>
+    <li><a href="#apx">巻末付録　A 3つの論理関係／B 記述の型／C 抜き出しの手順／D 論説文の頻出語彙</a></li>
+  </ol>
+</nav>
+
+<section class="best" id="best">
+  <h2>★ まずこれだけ覚えろ！BEST 20</h2>
+  <ol>
+    <li><span class="tag">大原則</span>答えは本文の中にしかない。自分の感想で答えるな。</li>
+    <li><span class="tag">大原則</span>「しかし」「だが」の後ろに筆者の本音がある。二重線を引け。</li>
+    <li><span class="tag">大原則</span>傍線部のヒントは前後2〜3文にある。遠くを探すな。</li>
+    <li><span class="tag">No.1</span>接続語に○をつけながら読め。道しるべだ。</li>
+    <li><span class="tag">No.6</span>「確かに〜。しかし…」→「しかし」の後だけが筆者の主張。</li>
+    <li><span class="tag">No.8</span>難しい言葉で止まるな。プラスかマイナスかだけ判断すれば足りる。</li>
+    <li><span class="tag">No.13</span>論説文は「AとBを比べて、片方を推す」構造。どっち推しか見つけろ。</li>
+    <li><span class="tag">No.18</span>「〜にほかならない」「〜べきだ」は確信度MAX。そこが主張だ。</li>
+    <li><span class="tag">No.27</span>小説の気持ちは、まず「プラスかマイナスか」で分けろ。</li>
+    <li><span class="tag">No.30</span>体の反応＝感情の証拠。「顔が熱い」＝恥、「拳を握る」＝悔しさ。</li>
+    <li><span class="tag">No.33</span>気持ちの「変化」を追え。最初→きっかけ→最後でどう変わったか。</li>
+    <li><span class="tag">No.42</span>「合っていないものを選べ」のNOT問題には大きく×印をつけろ。</li>
+    <li><span class="tag">No.43</span>「どういうことか」は傍線部を切り分け、パーツごとに本文の言葉へ置き換える。</li>
+    <li><span class="tag">No.45</span>選択肢は消去法。正解を探すな、間違いを消せ。</li>
+    <li><span class="tag">No.46</span>選択肢は前半と後半に分けて、それぞれ本文と照合しろ。</li>
+    <li><span class="tag">No.47</span>「すべて」「必ず」「だけ」が入った選択肢は9割ウソ。</li>
+    <li><span class="tag">No.48</span>本文にないけど「常識的に正しい」選択肢は罠。</li>
+    <li><span class="tag">No.57</span>記述は本文のキーワードを使え。自分の作文をするな。</li>
+    <li><span class="tag">No.60</span>記述の語尾は問いに合わせる。「なぜ→〜から」「どういうこと→〜こと」。</li>
+    <li><span class="tag">No.64</span>問題文の「条件」を見落とすな。条件ミスは中身が合っていても0点。</li>
+  </ol>
+</section>
+
+<h2 class="ch" id="gen">国語読解の「3大原則」</h2>
+
+<div class="gen">
+  <h3>《大原則1》答えは「本文の中」にしかない。</h3>
+  <p>自分の感想や常識で答えてはいけない。「筆者がどう書いているか」だけが正解だ。国語のテストは「あなたの意見」を聞いていない。「この文章には何と書いてあるか？」を聞いている。たとえ自分が「絶対こうだ」と思っても、本文に書いていなければ不正解。</p>
+  <p>答えを選んだら<b>「本文のどこが根拠か」を指でさせるか</b>を確かめる。さされない答えは、勘で選んでいる証拠だ。</p>
+</div>
+
+<div class="gen">
+  <h3>《大原則2》筆者の言いたいことは「形を変えて何度も出てくる」。</h3>
+  <p>同じことを、①難しい言葉で言う → ②例え話で言う → ③まとめ直す。この3つはぜんぶ「同じことの言い換え」だ。だから、一か所わからなくても大丈夫。別の場所でもっと優しく言ってくれている。</p>
+  <p>「同じようなこと、さっきも見たな」と思ったら、それが筆者の主張だ。</p>
+</div>
+
+<div class="gen">
+  <h3>《大原則3》ヒントは「傍線部のすぐそば」にある。</h3>
+  <p>傍線が引かれたら、遠くを探す前に「前後2〜3文」を徹底的に読め。答えの多くはそこにある。</p>
+  <p>探す順番を固定しておけ。<b>①傍線部の前後2〜3文 → ②その段落全部 → ③同じ話題を扱っている別の段落 → ④最終段落（結論）</b>。この順で探すから速い。①を飛ばして本文の端から探し始めるのが、一番時間を溶かす読み方だ。</p>
+</div>
+
+<h2 class="ch" id="ch1">第1章　文章の論理を追う（筆者の合図を拾う）</h2>
+<p class="chlead">この章で一番大事な3つ：<b>No.1</b>（接続語に○）、<b>No.3</b>（逆接の後ろ）、<b>No.6</b>（「確かに」は筆者の意見ではない）</p>
+
+
+
+<div class="pt key"><span class="no">1</span>
+  <h3>「接続語」に○をつけながら読め。これが最強の武器だ。</h3>
+  <p>接続語は文と文のつなぎ目に立っている「道しるべ（標識）」。読解は、この道しるべを追いかけるゲームだと思っていい。</p>
+  <div class="ex"><span class="lbl">書き込み例</span>多くの人は便利さを求める。<span class="cir">しかし</span>、便利さの中で私たちが失ったものがある。</div>
+</div>
+
+<div class="pt key"><span class="no">2</span>
+  <h3>接続語は6種類。これだけ覚えれば空欄補充も落とさない。</h3>
+  <ul>
+    <li>①<b>逆接</b>（しかし・だが・ところが・けれども・とはいえ）→「ここから話が逆になるぞ」。<b>この後に筆者の本音</b>。</li>
+    <li>②<b>順接</b>（だから・したがって・そこで・ゆえに）→前が<b>原因</b>、後ろが<b>結果</b>。</li>
+    <li>③<b>まとめ・言い換え</b>（つまり・要するに・すなわち・このように）→<b>結論</b>。超重要。</li>
+    <li>④<b>理由</b>（なぜなら・というのは）→後ろが理由の説明。</li>
+    <li>⑤<b>添加・並列</b>（また・さらに・しかも・第一に）→話が並んで続く。いくつあるか数える。</li>
+    <li>⑥<b>例示</b>（たとえば・具体的には）→後ろは具体例。前の「まとめの文」とセットで読む。</li>
+  </ul>
+  <p>ほかに<b>対比・選択</b>（一方・むしろ・または）と<b>転換</b>（さて・ところで）がある。空欄補充は「前と後ろがどの関係か」だけで決まる。意味で選ぶな、関係で選べ。</p>
+</div>
+
+<div class="pt key"><span class="no">3</span>
+  <h3>「しかし」「だが」「ところが」の後ろには二重線を引け。</h3>
+  <p>逆接の後ろは、筆者が一番言いたいことが来る「ゴールデンゾーン」。ここだけ読んでも主張がわかることすらある。</p>
+  <div class="ex">多くの人は便利さを求める。しかし、<span class="dbl">便利さの中で私たちが失ったものがある</span>。→ 二重線の部分が筆者の主張。</div>
+</div>
+
+<div class="pt"><span class="no">4</span>
+  <h3>「つまり」「要するに」の後ろにも線を引け。</h3>
+  <p>これは筆者が「わかりにくかったよね？まとめるとこういうことだよ」と親切に教えてくれている箇所。記述問題の答えに使える表現がそのまま入っていることが多い。</p>
+</div>
+
+<div class="pt"><span class="no">5</span>
+  <h3>「たとえば」の後ろの具体例は、読み飛ばしてもいい。</h3>
+  <p>ただし「その例は何を言いたくて出しているのか？」は必ず把握する。例え話の前後にある「まとめの文」とセットで理解すること。</p>
+  <p><b>例外</b>：その具体例に<b>傍線が引かれていたら精読</b>する。「なぜこの例を挙げたのか」を問う設問は、例そのものではなく、その前後のまとめ文が答えになる。</p>
+</div>
+
+<div class="pt key"><span class="no">6</span>
+  <h3>「確かに〜。しかし…」の「確かに」は筆者の意見ではない。</h3>
+  <p>これは「譲歩」という形。「あなたの言うことも一理あるけどね……でも本当はこうだよ」という構造。「しかし」の後ろだけが筆者の主張だ。</p>
+  <div class="ex">確かにスマホは便利だ。しかし、<span class="dbl">それに頼りすぎると</span>……→ 筆者はスマホを「心配」している。「便利だ」は筆者の本音ではない。</div>
+</div>
+
+<div class="pt"><span class="no">7</span>
+  <h3>「〜だろうか？」という疑問文には2種類ある。</h3>
+  <p>①本当に読者に問いかけている場合と、②「いや、そうじゃない！」という強い否定（反語）の場合がある。その直後の文を読めばどちらかわかる。反語の場合、直後に筆者の本音が来る。</p>
+  <div class="ex">「それで本当に幸せになれるだろうか。」→直後に「そんなはずはない」などが来たら反語。「なれない！」という強い否定。</div>
+</div>
+
+<div class="pt key"><span class="no">8</span>
+  <h3>難しい言葉が出てきても、絶対に止まるな。</h3>
+  <p>知らない言葉が出ても、前後の文を読めば「だいたいこういう意味かな」と推測できる。完璧にわからなくても<b>「プラスの意味か、マイナスの意味か」だけわかれば十分</b>。</p>
+</div>
+
+<div class="pt"><span class="no">9</span>
+  <h3>読点（、）が多い長い文は「誰が」「何を」「どうした」だけ抜き出す。</h3>
+  <p>主語と述語を見失うと、意味が取れなくなる。長い文は「骨」だけ残して読め。途中の修飾語は後から補えばいい。</p>
+</div>
+
+<div class="pt"><span class="no">10</span>
+  <h3>文章の種類を見分けろ。これで読み方が変わる。</h3>
+  <ul>
+    <li>会話文が多くて人物の名前が出てきたら→<b>小説</b></li>
+    <li>「〜である」「〜と考える」が多くて、筆者が意見を述べていたら→<b>論説文</b></li>
+    <li>「私は〜した」という体験談＋感想なら→<b>随筆（エッセイ）</b></li>
+  </ul>
+  <p>読み方のコツがそれぞれ違うので、最初に見分けることが大事。</p>
+</div>
+
+<div class="pt"><span class="no">11</span>
+  <h3>「 」（カギカッコ）がついた言葉に注意。</h3>
+  <p>筆者がわざとカギカッコをつけている場合、「世間ではこう言うけど、自分は違う意味で使っている」か「この言葉を疑っている」というサイン。</p>
+</div>
+
+
+<h2 class="ch" id="ch2">第2章　論説文・評論文の読み方（筆者の主張を見つける）</h2>
+<p class="chlead">この章で一番大事な3つ：<b>No.13</b>（二項対立）、<b>No.14</b>（世間の逆を推す）、<b>No.18</b>（強い語尾）</p>
+
+<div class="pt"><span class="no">12</span>
+  <h3>論説文は「筆者の主張（言いたいこと）」を見つけるゲームだ。</h3>
+  <p>筆者には必ず「伝えたいメッセージ」がある。それを見つけたら勝ち。文章の全部を完璧に理解する必要はない。「結局何が言いたいの？」がわかればOK。</p>
+</div>
+
+<div class="pt key"><span class="no">13</span>
+  <h3>「二項対立」を探せ。論説文の8割はこの構造だ。</h3>
+  <p>「西洋と日本」「自然と人工」「昔と今」「科学と文学」「個人と社会」——筆者はAとBを比べて、片方を推している。どっちを推しているか見つけろ。これがわかれば、主張の半分は見えたも同然。</p>
+  <div class="ex">「近代科学は合理性を重んじるが、昔の人々は自然との調和を大切にしていた」→「昔」と「今」の対比。筆者がどちらを良いと思っているかを探す。</div>
+  <p>見つけたら、本文の余白に <b>A ⇔ B</b> と書き、推している方に <span class="ok">◎</span> をつける。これだけで選択肢問題の正答率が変わる。</p>
+</div>
+
+<div class="pt key"><span class="no">14</span>
+  <h3>筆者が推しているのは、たいてい「世間が軽く見ている方」だ。</h3>
+  <p>よくあるパターン：「みんなは○○が大事だと思っているけど、本当は△△だ」。特に「昔の方が良かった」「自然が大事」「便利さの裏に問題がある」は超頻出パターン。</p>
+  <p>ただしこれは<b>当たりをつけるための予想</b>にすぎない。必ず本文の言葉（No.18の強い語尾・最終段落）で確認してから答えを決めろ。予想のまま答えるのは大原則1の違反だ。</p>
+</div>
+
+<div class="pt"><span class="no">15</span>
+  <h3>「〜とは……である」という定義文を見つけたら、大きく線を引け。</h3>
+  <p>筆者が「この言葉をこういう意味で使いますよ」と宣言している文。論理の出発点になるので、見逃すと文章全体がわからなくなる。</p>
+</div>
+
+<div class="pt"><span class="no">16</span>
+  <h3>「一般に〜」「ふつうは〜」「〜と言われている」の後には反論が来る。</h3>
+  <p>これは筆者が「世間の常識」を紹介しているだけ。自分の意見ではない。その後に「しかし本当は〜」と筆者自身の主張が続く確率が非常に高い。</p>
+  <div class="ex">「一般に、教育は知識を伝えることだと思われている。しかし〜」→「しかし」以降が筆者の考え。</div>
+</div>
+
+<div class="pt"><span class="no">17</span>
+  <h3>引用（「○○氏によると」「○○は〜と述べている」）→賛成か反対かを見極める。</h3>
+  <p>筆者がその人の意見を「味方（自分と同じ意見だから紹介）」として使っているのか、「敵（批判するために紹介）」として使っているのか。直後の文でわかる。</p>
+</div>
+
+<div class="pt key"><span class="no">18</span>
+  <h3>「〜にほかならない」「〜べきだ」「〜ねばならない」は確信度MAX。</h3>
+  <p>こういう強い語尾が出たら、それは筆者が一番力を込めている主張。ここに線を引いておけば、あとで設問を解くときに大きな武器になる。</p>
+  <p>仲間：「〜のである」「〜こそが」「〜と言わざるをえない」「まさに〜だ」。</p>
+</div>
+
+<div class="pt"><span class="no">19</span>
+  <h3>「〜にすぎない」は「たったそれだけのこと」という否定的な評価。</h3>
+  <p>「それは単なる思い込みにすぎない」→筆者はその考えを低く見ている、という意味。</p>
+</div>
+
+<div class="pt"><span class="no">20</span>
+  <h3>「第一に」「第二に」「第三に」と出てきたら、指を折って数えろ。</h3>
+  <p>いくつの理由・論点があるか整理する。記述問題で「理由を2つ書け」と言われた時に、漏らさないため。</p>
+</div>
+
+<div class="pt"><span class="no">21</span>
+  <h3>筆者が使う大きな言葉は「この文章の中での意味」で理解する。</h3>
+  <p>たとえば「自由」「文化」「豊かさ」などの大きな言葉は、筆者が独自の意味を与えていることがある。辞書の意味で読むとズレる。本文中の説明を見つけること。</p>
+</div>
+
+<div class="pt"><span class="no">22</span>
+  <h3>「事実」と「意見」を混同するな。</h3>
+  <p>「日本の人口は減っている」→事実。「人口減少は深刻だ」→意見。設問で問われているのがどちらかを見極める。</p>
+</div>
+
+<div class="pt"><span class="no">23</span>
+  <h3>「AではなくB」と来たら、Aに×、Bに◎。</h3>
+  <p>筆者はBを主張したいのであって、Aは否定されている側だ。シンプルだが超重要。</p>
+  <div class="ex">「大切なのは<span class="xx">速さ</span>ではなく、<span class="ok">正確さ</span>だ」→ 選択肢が「速さが大切」と書いていたら即×。</div>
+</div>
+
+<div class="pt"><span class="no">24</span>
+  <h3>「逆のことを言っているようで実は深い意味がある」表現に注意。</h3>
+  <p>「負けるが勝ち」「不自由だからこそ自由だ」のように、一見矛盾しているが真理を突く表現（逆説）は設問になりやすい。<b>「どういう意味で矛盾していないのか」</b>を本文の言葉で説明できれば、それが答えになる。</p>
+</div>
+
+<div class="pt"><span class="no">25</span>
+  <h3>筆者がわざと反対のことを言っている（皮肉）に騙されるな。</h3>
+  <p>「それは実に素晴らしいことだ」と書いてあっても、前後から「本当はダメだと思っている」とわかる場合がある。言葉だけでなく、文脈で判断すること。</p>
+</div>
+
+<div class="pt"><span class="no">26</span>
+  <h3>最終段落は「結論」か「今後への問いかけ」。必ず注意して読む。</h3>
+  <p>論説文の最後は、筆者が「結局こういうことだ」とまとめるか、「これからどうすべきか」を語っている。文章全体の主張を確認するのに最適な場所。</p>
+  <p>ただし最終段落が具体例や余談で終わる文章もある。その場合は「つまり」「〜べきだ」がある文（No.4・No.18）まで戻って主張を確認する。</p>
+</div>
+
+<h2 class="ch" id="ch3">第3章　小説・随筆の読み方（気持ちの変化を追う）</h2>
+<p class="chlead">この章で一番大事な3つ：<b>No.27</b>（プラスかマイナスか）、<b>No.30</b>（体の反応）、<b>No.33</b>（気持ちの変化）</p>
+
+<div class="pt key"><span class="no">27</span>
+  <h3>気持ちは「プラス」か「マイナス」かでまず分けろ。</h3>
+  <p>喜び・安心・期待＝プラス。悲しみ・怒り・不安・後悔＝マイナス。細かい感情の名前がわからなくても、プラスかマイナスかだけ判断できれば選択肢を半分に絞れる。まずはこれだけでいい。</p>
+</div>
+
+<div class="pt"><span class="no">28</span>
+  <h3>小説は「出来事→気持ち→行動」のセットで読め。</h3>
+  <p>何かが起きる→それで登場人物がどう感じる→だからどう行動する。この3つのつながりを追いかけるのが小説読解の基本だ。</p>
+  <div class="ex">友達にひどいことを言われた（<b>出来事</b>）→悲しくなった（<b>気持ち</b>）→家に帰ってひとりで泣いた（<b>行動</b>）</div>
+  <p>設問で問われるのは、たいてい真ん中の「気持ち」。だから答えは<b>出来事（原因）と行動（結果）の間から探す</b>。</p>
+</div>
+
+<div class="pt key"><span class="no">29</span>
+  <h3>情景描写（天気・風景・光・音）は、心の中を映す鏡だ。</h3>
+  <p>雨が降っている＝暗い気持ち。空が晴れてきた＝気持ちが明るくなった。夕焼け＝切なさや別れ。こういう「お約束」を知っていると心情が読める。</p>
+  <p><b>ただし逆に使うこともある</b>。「空はどこまでも晴れているのに、自分の心だけが沈んでいた」のように、<b>わざと反対に置いて心情を強調する</b>書き方もある。お約束は当たりをつけるためのもので、最後は本文の言葉で決める。</p>
+</div>
+
+<div class="pt key"><span class="no">30</span>
+  <h3>体の反応に注目しろ。それが感情の証拠だ。</h3>
+  <p>「顔が熱くなる」＝恥ずかしさか怒り。「胸が締めつけられる」＝悲しみ。「拳を握る」＝悔しさ。「視線を落とす」＝罪悪感。「肩の力が抜ける」＝安心。体は正直だ。</p>
+</div>
+
+<div class="pt"><span class="no">31</span>
+  <h3>「〜げに」「〜そうに」は心情語そのもの。</h3>
+  <p>「寂しげに笑った」「つらそうに目をそらした」——こういう表現が出たら、そこがそのまま心情の答えになる。見つけたら線を引け。</p>
+</div>
+
+<div class="pt"><span class="no">32</span>
+  <h3>セリフ（会話文）だけで判断するな。地の文に本音がある。</h3>
+  <p>人は口では「大丈夫」と言いながら、本当は全然大丈夫じゃないことがある。地の文（ナレーション部分）に「しかし、その手は小さく震えていた」とあれば、本音は不安だ。</p>
+</div>
+
+<div class="pt key"><span class="no">33</span>
+  <h3>気持ちの「変化」を追え。最初→きっかけ→最後でどう変わったか。</h3>
+  <p>テストで聞かれるのは「気持ちそのもの」より「どう変わったか」であることが多い。<b>「最初は〜だったが、○○をきっかけに〜になった」</b>と言えるようにする。</p>
+  <div class="ex"><span class="lbl">記述の型</span>最初は【マイナスの気持ち】だったが、【きっかけの出来事】によって【プラスの気持ち】に変わった。</div>
+</div>
+
+<div class="pt"><span class="no">34</span>
+  <h3>登場人物の「呼び方」が変わったら、関係の変化だ。</h3>
+  <p>「田中さん」→「田中」→「ゆうき」のように呼び方が変われば、心の距離が縮まったということ。逆に丁寧になったら、距離が広がった可能性もある。</p>
+</div>
+
+<div class="pt"><span class="no">35</span>
+  <h3>沈黙のシーン＝言葉にできないほど強い感情。</h3>
+  <p>何も言わない ≠ 何も感じていない。むしろ逆で、言葉にならないほどの怒り・悲しみ・戸惑い・感動を表している。</p>
+</div>
+
+<div class="pt"><span class="no">36</span>
+  <h3>小道具（アイテム）は心理の象徴。</h3>
+  <p>壊れた時計＝止まった時間。枯れた花＝失われた関係。物が何かの象徴として使われていることに気づけると、深い読みができる。</p>
+</div>
+
+<div class="pt"><span class="no">37</span>
+  <h3>「誰の目で見ているか（視点人物）」を固定する。</h3>
+  <p>一人称（「僕」「私」）の物語は、その人の心しかわからない。他の人物の気持ちは、あくまで「推測」であって「事実」ではない。選択肢が別人の心を言い切っていたら疑え。</p>
+</div>
+
+<div class="pt"><span class="no">38</span>
+  <h3>回想シーンが出てきたら、「今」との対比を意識。</h3>
+  <p>「昔は楽しかった（でも今はつらい）」「あの頃は何もわかっていなかった（でも今は成長した）」。回想は、今の状況を浮き彫りにするために使われる。</p>
+</div>
+
+<div class="pt"><span class="no">39</span>
+  <h3>「〜ようとした」は「迷い」や「ためらい」のサイン。</h3>
+  <p>「声をかけようとした——が、やめた。」→実際にはやっていない。やろうとしてやめたという心理を読み取る。</p>
+</div>
+
+<div class="pt"><span class="no">40</span>
+  <h3>随筆（エッセイ）は「体験＋考えたこと」のセット。</h3>
+  <p>前半に具体的な体験談、後半にそこから考えたこと（筆者の意見）が来る。意見は後半にあることが多い。つまり<b>体験部分は具体例、後半が主張</b>。論説文と同じ読み方に切り替えろ。</p>
+</div>
+
+<div class="pt"><span class="no">41</span>
+  <h3>小説のラストが曖昧なときは「テーマのヒント」だ。</h3>
+  <p>はっきりした結末を書かない終わり方は、「読者に考えてほしい」という筆者の意図。その物語が「本当に伝えたかったこと（テーマ）」を考えるきっかけになる。</p>
+</div>
+
+<h2 class="ch" id="ch4">第4章　設問の解き方・選択肢の見抜き方</h2>
+<p class="chlead">この章で一番大事な3つ：<b>No.45</b>（消去法）、<b>No.47</b>（極端な言葉は疑え）、<b>No.57</b>（記述は本文の言葉で）</p>
+
+<div class="pt key"><span class="no">42</span>
+  <h3>「合っていないものを選べ」（NOT問題）には大きく×印をつけろ。</h3>
+  <p>毎年、NOT問題で「合っているもの」を選んで失点する受験生が大量にいる。問題文に×印をつけるだけで防げるミスだ。印をつける2秒で5点を守れる。</p>
+  <div class="ex"><span class="lbl">やり方</span>「本文の内容と合っていないものを一つ選べ」の「合っていない」に <span class="xx">×</span> と書き込む。選択肢を消すときも「合っている＝消す」に頭を切り替える。</div>
+</div>
+
+<div class="pt key"><span class="no">43</span>
+  <h3>「どういうことか？」→傍線部を切り分けて、パーツごとに本文の言葉に置き換える。</h3>
+  <p>言い換え問題は、感覚で答えるものではなく<b>作業</b>だ。手順はこれ。</p>
+  <ul>
+    <li>①傍線部を意味のカタマリに切る（／を入れる）</li>
+    <li>②その中の<b>指示語・比喩・難しい言葉</b>に印をつける</li>
+    <li>③印をつけた語を、本文の言葉に置き換える（近くを探す＝大原則3）</li>
+    <li>④つなげて一文にし、語尾を「〜こと。」にそろえる</li>
+  </ul>
+  <div class="ex">「<u>その営み</u>は／<u>人間の証し</u>だ」→「その営み」＝本文の言葉に置換／「人間の証し」＝本文の言葉に置換 → つなげて「〜が〜であるということ。」</div>
+</div>
+
+<div class="pt"><span class="no">44</span>
+  <h3>「なぜか？」→「〜から」「〜ため」で終わる答えを作れ。</h3>
+  <p>理由を問う問題は、文末を「〜から。」で結べるかチェック。結べなければ答えがズレている。</p>
+  <p>書いたら<b>因果チェック</b>をする。「（自分の答え）だから、（傍線部）」と声に出して読み、自然につながればOK。つながらなければ根拠が違う。</p>
+</div>
+
+<div class="pt key"><span class="no">45</span>
+  <h3>選択肢は「消去法」が鉄則。正解を探すな、間違いを消せ。</h3>
+  <p>4つの選択肢から「これが正解！」を当てるのは難しい。でも「これは明らかに違う」を見つけるのは比較的カンタン。1つずつ×を消していけ。</p>
+  <div class="ex">アは「すべて」と書いてあるから <span class="xx">×</span> → ウは本文に書いてないことを言っているから <span class="xx">×</span> → 残ったイとエで、本文の根拠に近い方を選ぶ。</div>
+</div>
+
+<div class="pt key"><span class="no">46</span>
+  <h3>選択肢は「前半」と「後半」に分けて、それぞれ本文と照合しろ。</h3>
+  <p>前半は合っているけど後半がズレている——これが一番多い罠。選択肢の最後の部分まで気を抜くな。長い選択肢には自分で／を入れて切る。</p>
+</div>
+
+<div class="pt key"><span class="no">47</span>
+  <h3>「すべて」「必ず」「だけ」「のみ」「絶対に」→9割ウソ。</h3>
+  <p>こういう極端な言い切り表現は、たいてい本文にそこまで書いていない。見つけたらまず疑え。</p>
+  <p>残りの1割：<b>本文にも同じ強さで書いてあるとき</b>は正解になる。「疑う」＝「即×」ではない。本文に戻って強さを比べろ。</p>
+</div>
+
+<div class="pt key"><span class="no">48</span>
+  <h3>本文にない「一般常識」が書かれた選択肢は罠だ。</h3>
+  <p>世間一般では正しいことでも、本文に書いてなければ×。「常識的に正しい」と「本文に書いてある」はまったく別物だ。これは大原則1の応用。</p>
+</div>
+
+<div class="pt"><span class="no">49</span>
+  <h3>本文の言葉をそのままコピーしている選択肢は、意外と正解じゃないことがある。</h3>
+  <p>本文の言葉だけ借りて意味が微妙にズレている「オウム返し」の罠。逆に、本文の内容を正しく「言い換えている」選択肢の方が正解になりやすい。</p>
+  <p>判断基準は<b>「言葉が同じか」ではなく「内容が同じか」</b>。ここを間違えるとNo.54と矛盾する。</p>
+</div>
+
+<div class="pt"><span class="no">50</span>
+  <h3>原因と結果が逆になっていないか確認しろ。</h3>
+  <p>本文に「AだからBになった」と書いてあるのに、選択肢が「BだからA」とすり替えているパターン。よくある罠だ。</p>
+  <div class="ex">本文：「雨が降ったから試合が中止になった」<br>× な選択肢：「試合が中止になったから雨が降った」——原因と結果が逆！</div>
+</div>
+
+<div class="pt"><span class="no">51</span>
+  <h3>「ちょっと影響がある」を「大きな影響がある」と盛っている選択肢は×。</h3>
+  <p>本文にはおだやかに書いてあるのに、選択肢が大げさにしている（盛りすぎ）パターン。逆に、本文より控えめすぎる（小さくしすぎ）パターンもある。</p>
+</div>
+
+<div class="pt"><span class="no">52</span>
+  <h3>理由のヒントは傍線部の「後ろ」にあることも多い。</h3>
+  <p>「〜からだ。」「その原因は〜。」のように、理由を<b>後から説明する</b>書き方がある。前だけ見て決めるな。前後の両方を見るのが原則（大原則3）。</p>
+</div>
+
+<div class="pt"><span class="no">53</span>
+  <h3>「指示語（これ・それ・あのこと）」が問われたら、直前を探す。</h3>
+  <p>指示語の内容を見つけたら、指示語をその内容に入れ替えて読んでみる。文の意味が通じれば正解。通じなければやり直し。</p>
+  <p>注意：指示語は<b>一文だけでなく、前の数文や段落全体をまとめて指す</b>こともある。「一語だけ」で探すと足りないことがある。</p>
+</div>
+
+<div class="pt"><span class="no">54</span>
+  <h3>迷って2つに絞れたら、「本文の根拠に近い方」を選べ。</h3>
+  <p>どちらも合っているように見える時は、本文の内容により忠実な方が正解。「本文のどこが根拠か」を指さしできる方を選べ（大原則1）。</p>
+</div>
+
+<div class="pt"><span class="no">55</span>
+  <h3>迷ったら「本文と同じ広さ・同じ強さ」の方を選べ。</h3>
+  <p>本文より<b>広げすぎ（言い過ぎ・一般化しすぎ）</b>も、本文より<b>狭すぎ（限定しすぎ）</b>もどちらも×。「本文の書きぶりにピタリと重なるサイズ」を選ぶ。No.47・No.51とセットで使え。</p>
+  <div class="ex">本文「都市では〜の傾向がある」<br>× 広げすぎ：「日本人はすべて〜である」／× 狭すぎ：「東京のA地区だけが〜である」</div>
+</div>
+
+<div class="pt"><span class="no">56</span>
+  <h3>選択肢同士を比べるな。選択肢と「本文」を比べろ。</h3>
+  <p>アとイで迷うとき、アとイを見比べ続けても答えは出ない。それぞれを本文に戻って確認すること。</p>
+</div>
+
+<div class="pt key"><span class="no">57</span>
+  <h3>記述問題は、本文の言葉（キーワード）を必ず使え。自分の作文をするな。</h3>
+  <p>記述の答えは「本文から拾って組み立てる」もの。自分のオリジナルの表現で書くと、採点者が根拠を確認できないので点にならない。</p>
+</div>
+
+<div class="pt"><span class="no">58</span>
+  <h3>記述の字数は「8割以上（できれば9割）」埋める。</h3>
+  <p>40字以内なら32字以上、60字以内なら48字以上。少なすぎると、必要な要素が入っていないと見なされる。</p>
+  <ul>
+    <li><b>「〜字以内」</b>＝1字でも超えたら0点。絶対に超えるな。</li>
+    <li><b>「〜字程度」</b>＝前後1割くらいはOK。40字程度なら36〜44字。</li>
+    <li><b>句読点（、。）やカギカッコも1字に数える</b>。数え忘れが原因の0点は毎年出る。</li>
+  </ul>
+</div>
+
+<div class="pt"><span class="no">59</span>
+  <h3>字数が足りないときは「修飾語」を足す。多すぎるときは「具体例」を削る。</h3>
+  <p>「どんな」「どのように」をつけると字数が増える。逆に、たとえ話を削って短くまとめると字数が減る。<b>削ってはいけないのはキーワードと語尾</b>。</p>
+</div>
+
+<div class="pt key"><span class="no">60</span>
+  <h3>記述の末尾は、問いに合わせた語尾にする。</h3>
+  <table>
+    <tr><th>問い</th><th>語尾</th></tr>
+    <tr><td>なぜか／理由を書け</td><td>〜から。／〜ため。</td></tr>
+    <tr><td>どういうことか</td><td>〜（という）こと。</td></tr>
+    <tr><td>どういう気持ちか</td><td>〜という気持ち。</td></tr>
+    <tr><td>どのような人物か</td><td>〜な人物。（問いの名詞で終える）</td></tr>
+    <tr><td>どう変わったか</td><td>〜から〜に変わった。</td></tr>
+  </table>
+  <p>語尾がズレると、中身が合っていても減点される。書き終わったら語尾だけもう一度見ろ。</p>
+</div>
+
+<div class="pt"><span class="no">61</span>
+  <h3>空欄補充は、前後の「流れ」から攻める。</h3>
+  <p>空欄の前に「しかし」があれば、前の内容と反対のことが入る。「だから」があれば、前の内容の結果が入る。プラスかマイナスかだけでも判断せよ。接続語の空欄はNo.2の6分類で決める。</p>
+</div>
+
+<div class="pt"><span class="no">62</span>
+  <h3>「文をどこに入れるか（脱文挿入）」は、指示語と接続語が手がかり。</h3>
+  <p>その文に「これ」「そのため」などがあれば、「これ」が指す内容の直後に入る。試しに入れてみて、前後の文と自然につながるか確認する。</p>
+</div>
+
+<div class="pt key"><span class="no">63</span>
+  <h3>「書き抜き問題」は一字一句正確に。句読点も含めて。</h3>
+  <p>自分の言葉で書き直してはいけない。本文からそのままコピーするのが「書き抜き」。一文字でも違えば0点。</p>
+  <p><b>指定字数は最大のヒント</b>だ。「15字で抜き出せ」なら、候補はその長さのカタマリしかない。まず字数を数えて候補を絞れ（→巻末付録C）。</p>
+</div>
+
+<div class="pt key"><span class="no">64</span>
+  <h3>問題文の「条件」を見落とすな。</h3>
+  <p>「本文中の言葉を使って」「30字以内で」「第3段落から」「ひらがなで」——条件を守らないと、中身が合っていても0点になる。<b>問題文の条件部分に線を引け</b>。</p>
+</div>
+
+<h2 class="ch" id="ch5">第5章　表現技法を見抜く</h2>
+<p class="chlead">この章で一番大事な3つ：<b>No.65</b>（二重否定）、<b>No.67</b>（比喩の答え方）、<b>No.72</b>（直喩と暗喩）</p>
+
+<div class="pt key"><span class="no">65</span>
+  <h3>「二重否定」は否定の数を<b>数えて</b>判断する。偶数＝肯定、奇数＝否定。</h3>
+  <p>否定が2つ重なれば肯定になる。マイナス×マイナス＝プラスと同じ考え方。ただし<b>数え間違えると意味が真逆になる</b>ので、必ず指で数えろ。</p>
+  <div class="ex"><span class="lbl">○ 否定2つ＝肯定</span>「その努力が<b>無</b>意味だった<b>わけではない</b>」→ 否定2つ → <b>「意味はあった」</b></div>
+  <div class="ex"><span class="lbl">× ひっかけ・否定3つ＝否定のまま</span>「その努力が<b>無</b>意味で<b>ない</b>とは<b>言えない</b>」→ 否定3つ（無・ない・言えない）→ <b>「意味があるとは言い切れない」</b>。うっかり「意味がある」と読むと真逆になる。</div>
+  <p>もうひとつ大事なこと。二重否定には<b>強さの差</b>がある。ここを混同すると選択肢問題で落とす。</p>
+  <ul>
+    <li><b>強い肯定</b>：「〜ないものはない」「〜ないわけにはいかない」「〜ざるをえない」＝「絶対にそうだ」</li>
+    <li><b>控えめな肯定（部分肯定）</b>：「〜ないわけではない」「〜ないとは言えない」＝「少しはそうだ」くらい</li>
+  </ul>
+  <p>本文が控えめな二重否定なのに、選択肢が「強く主張している」と書いていたら、それは盛りすぎで×（No.51）。</p>
+</div>
+
+<div class="pt"><span class="no">66</span>
+  <h3>「倒置法」は、後ろに持ってきた言葉を強調している。</h3>
+  <p>「美しいのだ、この風景は。」→普通は「この風景は美しい」。わざわざ語順をひっくり返しているのは「美しい」を強調したいから。</p>
+</div>
+
+<div class="pt key"><span class="no">67</span>
+  <h3>「比喩」の説明問題では、たとえを「そのまま訳す」のはダメ。</h3>
+  <p>「心に花が咲いた」を「花が咲いたということ」と答えてはいけない。「うれしい気持ちでいっぱいになったということ」のように、比喩が「本当は何を言いたいのか」を答える。</p>
+  <p>手順は決まっている。<b>①たとえられているもの（心）を特定 → ②たとえ（花が咲く）が持つイメージを言葉にする → ③たとえの言葉を消して書く</b>。答えの中に比喩の言葉が残っていたら、それは訳せていない証拠だ。</p>
+</div>
+
+<div class="pt"><span class="no">68</span>
+  <h3>「体言止め」は余韻を残す技法。</h3>
+  <p>「広がる青い空。」のように名詞で文を終わらせる。映画のラストシーンのように、余韻を感じさせる効果がある。</p>
+</div>
+
+<div class="pt"><span class="no">69</span>
+  <h3>「擬人法」は人じゃないものを人のように描く。</h3>
+  <p>「風がささやく」「空が泣いている」。対象に親しみを感じさせたり、情景を鮮やかにする効果。情景描写と組み合わさると、そのまま心情のヒントになる（No.29）。</p>
+</div>
+
+<div class="pt"><span class="no">70</span>
+  <h3>「省略（……）」には、言葉にできない深い感情がある。</h3>
+  <p>文が「……」で終わっている場合、あえて書かないことで感情の深さを伝えている。</p>
+</div>
+
+<div class="pt"><span class="no">71</span>
+  <h3>「〜こそ」は「これだけは絶対に！」という最強の強調。</h3>
+  <p>「今こそ行動すべきだ」→「他のときじゃなく“今”が一番大事」という意味。</p>
+</div>
+
+<div class="pt key"><span class="no">72</span>
+  <h3>直喩と暗喩の違いを知っておけ。</h3>
+  <ul>
+    <li><b>直喩（明喩）</b>＝「〜のような」「〜みたいな」「〜のごとく」がついているたとえ。見つけやすい。</li>
+    <li><b>暗喩（隠喩）</b>＝「〜のような」がないたとえ。見つけにくい。※テストでは「隠喩」と書かれることもあるが同じもの。</li>
+  </ul>
+  <p>「心の花が枯れた」のような暗喩の方が設問になりやすい。</p>
+</div>
+
+<div class="pt"><span class="no">73</span>
+  <h3>「受身（〜れる・られる）」は、主語が「される側」のサイン。</h3>
+  <p>「叱られた」「振り回された」→主語がどうしようもない状況にいることを示す。</p>
+</div>
+
+<div class="pt"><span class="no">74</span>
+  <h3>「使役（〜させる）」は力関係を示す。</h3>
+  <p>「やらせる」「行かせる」→誰かが誰かを動かしている。上下関係のヒント。</p>
+</div>
 
 <h2 class="ch" id="apx">巻末付録</h2>
-<div class="apx"><h3>付録A　問いから解き方を選ぶ早見表</h3>
-<table class="apx-logic"><tr><th>問われること</th><th>本文で探すもの</th><th>答案の確認</th></tr>
-<tr><td data-label="問われること">指示内容（2）</td><td data-label="本文で探すもの">指す物・行為・出来事</td><td data-label="答案の確認">中身を代入して意味が通るか。</td></tr>
-<tr><td data-label="問われること">どういうことか（21）</td><td data-label="本文で探すもの">指示語・比喩・抽象語の説明</td><td data-label="答案の確認">傍線部の各部分を具体化したか。</td></tr>
-<tr><td data-label="問われること">なぜか（22）</td><td data-label="本文で探すもの">原因・事情・判断の根拠</td><td data-label="答案の確認">その理由で、問われたことになるか。</td></tr>
-<tr><td data-label="問われること">心情（14）</td><td data-label="本文で探すもの">状況・言動・内面の描写</td><td data-label="答案の確認">動作を気持ちの言葉に直したか。</td></tr>
-<tr><td data-label="問われること">変化（15）</td><td data-label="本文で探すもの">変化前・きっかけ・変化後</td><td data-label="答案の確認">何についての変化か明確か。</td></tr>
-<tr><td data-label="問われること">主張・要約（7・12）</td><td data-label="本文で探すもの">繰り返される考えと結論</td><td data-label="答案の確認">具体例の細部に偏っていないか。</td></tr>
-<tr><td data-label="問われること">選択（23・24）</td><td data-label="本文で探すもの">合う根拠と、違う部分</td><td data-label="答案の確認">部分的一致で選んでいないか。</td></tr>
-<tr><td data-label="問われること">抜き出し（26）</td><td data-label="本文で探すもの">必要な意味がそろう範囲</td><td data-label="答案の確認">字数・表記・範囲・答え方は合うか。</td></tr></table><p><b>接続語の手がかり</b>　つまり＝言い換え・まとめ／たとえば＝具体例／しかし＝逆接／一方＝対比など／だから＝理由を受けた結果・判断／なぜなら＝理由の説明／また・さらに＝追加／または＝選択。意味を覚えたら、実際の前後の内容を結ぶ。</p></div>
-<div class="apx"><h3>付録B　選択肢で見つけたい「ずれ」</h3>
-<table><tr><th>ずれの種類</th><th>照合するところ</th></tr>
-<tr><td>人物・対象が違う</td><td>誰が、誰に、何をしたか。</td></tr>
-<tr><td>理由・関係が違う</td><td>本文に同じ語があっても、AだからBが保たれているか。</td></tr>
-<tr><td>範囲・程度が違う</td><td>「一部」と「全員」、「こともある」と「必ず」、「少し」と「完全に」。</td></tr>
-<tr><td>本文から言えない</td><td>目的・性格・事情などを、常識だけで補っていないか。</td></tr>
-<tr><td>問いに答えていない</td><td>内容は正しくても、理由の問いに結果を答えていないか。</td></tr></table>
-<p><b>決め手は本文との照合。</b>長い選択肢や強い表現を、見た目だけで消さない。消せた理由を言葉にし、残った答えにも根拠があるか確かめる。</p></div>
-<div class="apx"><h3>付録C　記述の組み立て方</h3>
-<p><b>理由</b>　〔原因・事情・判断の根拠〕から。<br><b>意味</b>　〔誰が・何が〕〔具体的にどうする・どんな状態か〕ということ。<br><b>心情</b>　〔具体的な気持ち〕。原因も求められたら〔出来事〕を加える。<br><b>変化</b>　〔前の気持ち・考え〕から、〔きっかけ〕によって、〔後の気持ち・考え〕へ変わった。<br><b>自分の意見</b>　〔本文・資料の内容〕を踏まえ、〔自分の考え〕。理由は〔根拠・経験・具体例〕。</p>
-<p>本文の材料をそろえてから、この形を使う。解答欄の後に言葉が続く場合は、その続きに合わせる。<b>型だけ整えても、必要な内容が抜けていれば不十分。</b></p></div>
-<div class="apx"><h3>付録D　表現技法を得点につなげる</h3>
-<table class="apx-logic"><tr><th>表現</th><th>見分け方・読み方</th><th>説明の例</th></tr>
-<tr><td data-label="表現">直喩</td><td data-label="見分け方・読み方">「〜のようだ」「〜みたいだ」などで、たとえと示す。</td><td data-label="説明の例">「言葉は道しるべのようだ」＝進む方向を教えるという共通点を読む。</td></tr>
-<tr><td data-label="表現">暗喩（隠喩）</td><td data-label="見分け方・読み方">「〜のようだ」などを使わず、別のものにたとえる。</td><td data-label="説明の例">「言葉が道しるべになった」＝何をすべきか判断する助けになった。</td></tr>
-<tr><td data-label="表現">擬人法</td><td data-label="見分け方・読み方">人以外のものを、人の動き・感情などで表す。</td><td data-label="説明の例">「風がささやく」＝風の音を静かな語りかけのように感じさせる。</td></tr>
-<tr><td data-label="表現">倒置法</td><td data-label="見分け方・読み方">普通の語順に戻し、何が強調されるかを読む。</td><td data-label="説明の例">「忘れない、あの言葉を」＝忘れないという思いを先に強く示す。</td></tr>
-<tr><td data-label="表現">体言止め</td><td data-label="見分け方・読み方">名詞で結び、どの情景や物を印象付けたか。</td><td data-label="説明の例">「誰もいない教室」＝その場面を印象に残す。寂しさなどは前後から読む。</td></tr>
-<tr><td data-label="表現">反復法</td><td data-label="見分け方・読み方">繰り返した言葉が表す思いや状態を読む。</td><td data-label="説明の例">「待った。いつまでも待った」＝待ち続ける長さや思いを強調する。</td></tr></table>
-<p><b>名前を問う問題</b>には技法名、<b>効果を問う問題</b>には何をどう印象付けるかを書く。「余韻がある」だけで終わらない。直喩は「〜のようだ」などでたとえと示し、暗喩はそれを明示せず重ねる。「雨が降るようだ」の推測は直喩ではない。</p><p><b>意味を取り違えやすい言い方</b>　「意味がないわけではない」＝意味があることを控えめに認める。「行かないわけにはいかない」＝行く必要がある。「行けないわけではない」＝行くことは可能。「必ず成功するわけではない」＝成功すると決まってはいない。否定が何にかかるかを読む。</p><p><b>人物の役割も確認</b>　「私は友人に励まされた」では励ました人は友人。「母は弟を遊ばせた」では遊ぶ人は弟、遊ばせた人は母。受身・使役では、文の主語と動作をする人を混同しない。</p></div>
-<div class="apx"><h3>付録E　論説文の語彙を文脈で読む</h3>
-<table><tr><th>言葉</th><th>基本の意味と確認すること</th></tr>
-<tr><td>具体・抽象</td><td>具体＝個々の事例や姿。抽象＝共通する特徴を取り出して捉えること。例とまとめを結ぶ。</td></tr>
-<tr><td>主観・客観</td><td>主観＝自分の立場からの見方。客観＝個人的な思い込みを離れた見方。誰の判断で、何が根拠かを見る。</td></tr>
-<tr><td>普遍・特殊</td><td>普遍＝広く共通して成り立つこと。特殊＝限られた条件や対象に固有であること。適用する範囲を見る。</td></tr>
-<tr><td>絶対・相対</td><td>絶対＝他との関係や条件に左右されないこと。相対＝関係や比較によって決まること。比較の基準を探す。</td></tr>
-<tr><td>本質・現象</td><td>本質＝そのものを成り立たせる根本的な性質。現象＝外に現れて捉えられる姿や出来事。</td></tr>
-<tr><td>必然・偶然</td><td>必然＝条件や理由から避けられないこと。偶然＝必然的なつながりによらず起こること。</td></tr>
-<tr><td>相対化</td><td>別の立場や条件と比べ、自分の見方を捉え直すこと。</td></tr>
-<tr><td>合理的</td><td>道理にかなっていること。本文によっては、目的に対する方法の適切さや無駄の少なさを指す。</td></tr>
-<tr><td>アイデンティティ</td><td>自分が自分であるという感覚や、そのよりどころ。本文では何をその基盤としているかを見る。</td></tr></table>
-<p>辞書的な意味を足場にし、本文の「〜とは」「つまり」「たとえば」で使い方を確かめる。<b>知らない言葉があっても、前後の説明や対比から読める部分を探す。</b></p></div>
-<div class="apx"><h3>付録F　解き直しの記録</h3><p>①問われたこと：＿＿＿＿　②正解の根拠となる箇所：＿＿＿＿<br>③自分の答えがずれた部分：＿＿＿＿　④次に行う確認：＿＿＿＿</p><p><b>記入例</b>　①理由。②第3段落の「相手の事情を知った」。③「賛成した」と勝手に補った。④本文に書かれた判断の強さと、選択肢の強さを比べる。</p><p>復習後は、答えを隠して説明し直す。別の文章でも同じ確認を使い、<b>どの読み違いが減ったか</b>を見る。</p></div>
-<footer class="colophon">国語読解・完全攻略バイブル｜JUKEN CAMP</footer>
 
-</div></body></html>
+<div class="apx">
+  <h3>付録A　読解の3本の筋（設問はこの3つしか聞いてこない）</h3>
+  <p>設問を見たら、まず「どの筋を聞かれているか」を判定する。判定できれば、探す場所が決まる。</p>
+  <table>
+    <tr><th>筋</th><th>目印になる言葉</th><th>聞かれ方</th></tr>
+    <tr><td><b>①イコール</b>（言い換え）</td><td>つまり・要するに・たとえば・比喩</td><td>「どういうことか」「言い換えている部分を抜き出せ」</td></tr>
+    <tr><td><b>②対立</b>（対比）</td><td>しかし・一方・〜ではなくB・確かに〜</td><td>「筆者の主張は」「AとBの違いを説明せよ」</td></tr>
+    <tr><td><b>③因果</b>（原因→結果）</td><td>だから・なぜなら・〜ため・〜から</td><td>「なぜか」「理由を書け」</td></tr>
+  </table>
+  <p>①は<b>抽象と具体</b>の関係でもある。「難しい言い方（抽象）」と「例え話・具体例（具体）」は同じことを言っている。だから<b>具体例がわからなくても、その前後のまとめ文を読めばいい</b>。逆に、まとめ文が難しければ、具体例から意味を推測すればいい。</p>
+</div>
+
+<div class="apx">
+  <h3>付録B　記述問題の「型」5パターン</h3>
+  <p>記述は作文ではない。型に本文の言葉を入れるだけの作業だ。</p>
+  <ol>
+    <li><b>理由</b>「〔本文の根拠〕から。」　→ 書けたら「根拠だから傍線部」と音読してチェック（No.44）</li>
+    <li><b>言い換え</b>「〔パーツA＝本文の言葉〕が〔パーツB＝本文の言葉〕だということ。」（No.43）</li>
+    <li><b>心情</b>「〔出来事〕で、〔心情語〕という気持ち。」　→ 原因を必ず入れる。心情語だけでは足りない</li>
+    <li><b>変化</b>「最初は〔A〕だったが、〔きっかけ〕によって〔B〕に変わった。」（No.33）</li>
+    <li><b>要約（50字）</b>「筆者は〔対象〕について、〔主張〕だと述べている。」</li>
+  </ol>
+  <p>共通ルール4つ：<b>①本文の言葉を使う ②指定字数の8〜9割 ③句読点も1字 ④語尾を問いに合わせる</b>。</p>
+  <p>採点は<b>要素ごと</b>だ。「原因」「心情」など入れるべき要素が1つ入れば部分点が入る。だから<b>白紙にせず、要素を1つでも書く</b>。自己採点も、模範解答と丸ごと比べるのではなく「要素がいくつ入ったか」で数える。</p>
+</div>
+
+<div class="apx">
+  <h3>付録C　抜き出し問題の手順（5ステップ）</h3>
+  <ol>
+    <li>指定字数を問題文からメモする（例：15字）</li>
+    <li>傍線部の中の<b>キーワード</b>を1つ決める（何について探すのか）</li>
+    <li>そのキーワードと同じ言葉・似た言葉が出てくる場所を、大原則3の順番で探す</li>
+    <li>候補を見つけたら<b>字数を数える</b>（句読点も1字）。合わなければ切れ目をずらす</li>
+    <li>写したら、本文と自分の答えを指でたどって1字ずつ照合する</li>
+  </ol>
+  <p>コツ：抜き出しの答えは、たいてい<b>「つまり」「要するに」の後ろ</b>か<b>最終段落</b>にある。まとめの文＝出題者が抜かせたい文だ。</p>
+</div>
+
+<div class="apx">
+  <h3>付録D　論説文の頻出語彙（対立をつかむ道具）</h3>
+  <p>論説文は「AとBを比べて片方を推す」構造（No.13）。<b>対になる言葉</b>を知っていれば、その軸が一瞬で見える。</p>
+  <ol class="words">
+    <li>具体 ⇔ 抽象</li>
+    <li>主観 ⇔ 客観</li>
+    <li>普遍 ⇔ 特殊（個別）</li>
+    <li>絶対 ⇔ 相対</li>
+    <li>必然 ⇔ 偶然</li>
+    <li>本質 ⇔ 現象</li>
+    <li>全体 ⇔ 部分</li>
+    <li>理性 ⇔ 感性</li>
+    <li>精神 ⇔ 物質</li>
+    <li>能動 ⇔ 受動</li>
+    <li>自然 ⇔ 人工（人為）</li>
+    <li>伝統 ⇔ 革新</li>
+    <li>近代 ⇔ 前近代（昔）</li>
+    <li>西洋 ⇔ 東洋（日本）</li>
+    <li>個人 ⇔ 社会（共同体）</li>
+    <li>都市 ⇔ 地方</li>
+    <li>効率 ⇔ むだ・ゆとり</li>
+    <li>理想 ⇔ 現実</li>
+  </ol>
+  <p>意味を押さえておきたい語：<b>相対化</b>＝絶対だと思っていたものを「一つの見方にすぎない」と見直すこと／<b>合理化</b>＝むだを省いて効率よくすること／<b>疎外</b>＝人間らしさが失われ、よそよそしいものになること／<b>概念</b>＝ものごとをまとめてとらえた考え／<b>アイデンティティ</b>＝自分が自分であるという感覚／<b>逆説（パラドックス）</b>＝矛盾のようで真理を含む言い方。</p>
+  <p>本文でこの対を見つけたら、余白に <b>A ⇔ B</b> と書き、筆者が推している側に ◎ をつける。それだけで選択肢が半分に切れる。</p>
+</div>
+
+<footer class="colophon">国語読解・完全攻略バイブル　｜　JUKEN CAMP</footer>
+
+</div>
+</body>
+</html>
